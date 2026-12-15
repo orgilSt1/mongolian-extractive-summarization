@@ -12,7 +12,7 @@ Ikon.mn сайтын 2400 мэдээ дээр экстрактив хураан�
 | Хавтас | Агуулга |
 |---|---|
 | `training/` | Туршилтын бүх код, тохиргоо, нийтэлсэн үр дүн (`results/`). Дэлгэрэнгүйг [training/README.md](training/README.md)-ээс үзнэ үү. |
-| `paper/` | Эцсийн өгүүлэл: `MunkhOrgil_paper_final.docx` (Word), `MunkhOrgil_paper_final.pdf`, `latex/` (XeLaTeX эх файл). |
+| `paper/` | Эцсийн өгүүлэл: `MunkhOrgil_Temuulen_Batzolboo.docx` (Word), `MunkhOrgil_Temuulen_Batzolboo.pdf`, `latex/` (XeLaTeX эх файл). |
 | `paper/figures/` | Өгүүллийн зургууд хоёр хувилбараар: `rouge_x100/` (ROUGE × 100, өгүүлэлд ашигласан) ба `rouge_decimal/` (анхны 0–1 утга). `make_paper_figures_x100.py` болон `make_paper_figures.py` скриптүүд `training/results/`-аас тус бүрийг дахин үүсгэнэ. |
 
 ## Үндсэн үр дүн (ROUGE-L F1 × 100, Eval-45 багц)
