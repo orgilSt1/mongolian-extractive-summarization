@@ -1,0 +1,850 @@
+{
+  "accounting": {
+    "raw_corpus_total_articles": 2750,
+    "excluded_during_cleaning": 350,
+    "total_articles_read": 2400,
+    "evaluated_articles": 2400,
+    "non_trivial_articles_n_ge_4": 2200,
+    "trivial_articles_n_eq_3": 200,
+    "skipped_articles_count": 0,
+    "skipped_articles": [],
+    "total_sentences_evaluated": 55434,
+    "summary_length_k": 3
+  },
+  "hyperparameters": {
+    "tfidf_idf_mode": "corpus",
+    "textrank_damping": 0.85,
+    "lexrank_threshold_tau": 0.1,
+    "lexrank_damping": 0.85,
+    "position_alpha": 0.2,
+    "mmr_lambda": 0.7
+  },
+  "neural_models_status": {
+    "mongolian_bert": {
+      "enabled": true,
+      "status": "ok",
+      "model_name": "tugstugi/bert-base-mongolian-cased",
+      "tokenizer_class": "AlbertTokenizer",
+      "tokenizer_is_fast": false,
+      "pooling": "mean_masked",
+      "max_length": 256,
+      "n_sentences": 55434,
+      "sentences_sha256": "b02afd93a4e425e722c2b4eeddc0d83391adacc1695353e52f7426f7e44b3e6d",
+      "embedding_dim": 768,
+      "device": "cuda",
+      "vocab_resized_from": 32000,
+      "batch_size": 32,
+      "runtime_sec": 475.804,
+      "sents_per_sec": 116.51,
+      "peak_memory_mb": 651.28,
+      "library_versions": {
+        "python": "3.11.0",
+        "numpy": "2.3.3",
+        "torch": "2.7.1+cu118",
+        "transformers": "4.57.3",
+        "sentence_transformers": "5.7.0",
+        "tokenizers": "0.22.1",
+        "sentencepiece": "0.2.1"
+      },
+      "cached": true,
+      "cache_file": "bert_full_55434.npz"
+    },
+    "mongolian_sbert": {
+      "enabled": true,
+      "status": "ok",
+      "model_name": "gmunkhtur/paraphrase-mongolian-minilm-mn_v2",
+      "tokenizer_class": "BertTokenizerFast",
+      "tokenizer_is_fast": true,
+      "pooling": "sentence_transformer_mean",
+      "max_length": 128,
+      "n_sentences": 55434,
+      "sentences_sha256": "b02afd93a4e425e722c2b4eeddc0d83391adacc1695353e52f7426f7e44b3e6d",
+      "embedding_dim": 384,
+      "device": "cuda",
+      "batch_size": 64,
+      "runtime_sec": 45.947,
+      "sents_per_sec": 1206.48,
+      "peak_memory_mb": 407.01,
+      "library_versions": {
+        "python": "3.11.0",
+        "numpy": "2.3.3",
+        "torch": "2.7.1+cu118",
+        "transformers": "4.57.3",
+        "sentence_transformers": "5.7.0",
+        "tokenizers": "0.22.1",
+        "sentencepiece": "0.2.1"
+      },
+      "cached": true,
+      "cache_file": "sbert_full_55434.npz"
+    }
+  },
+  "full_corpus_2400_tfidf_space": {
+    "Lead-3": {
+      "coverage": 0.6488,
+      "title_sim": 0.2727,
+      "redundancy": 0.1064,
+      "coherence": 0.1076,
+      "order_continuity": 1.0,
+      "mean_rel_pos": 0.1428,
+      "lead3_overlap": 1.0,
+      "runtime_sec": 0.005
+    },
+    "TF-IDF": {
+      "coverage": 0.7223,
+      "title_sim": 0.2846,
+      "redundancy": 0.2431,
+      "coherence": 0.2471,
+      "order_continuity": 0.6719,
+      "mean_rel_pos": 0.4392,
+      "lead3_overlap": 0.4099,
+      "runtime_sec": 1.253
+    },
+    "TF-IDF + Position": {
+      "coverage": 0.7228,
+      "title_sim": 0.2914,
+      "redundancy": 0.2375,
+      "coherence": 0.2408,
+      "order_continuity": 0.6877,
+      "mean_rel_pos": 0.3827,
+      "lead3_overlap": 0.4651,
+      "runtime_sec": 1.253
+    },
+    "TF-IDF + MMR": {
+      "coverage": 0.7313,
+      "title_sim": 0.2868,
+      "redundancy": 0.2158,
+      "coherence": 0.2185,
+      "order_continuity": 0.6608,
+      "mean_rel_pos": 0.4362,
+      "lead3_overlap": 0.4129,
+      "runtime_sec": 1.253
+    },
+    "TF-IDF + Position + MMR": {
+      "coverage": 0.7306,
+      "title_sim": 0.2928,
+      "redundancy": 0.2106,
+      "coherence": 0.2135,
+      "order_continuity": 0.6827,
+      "mean_rel_pos": 0.3727,
+      "lead3_overlap": 0.4775,
+      "runtime_sec": 1.253
+    },
+    "TextRank": {
+      "coverage": 0.7265,
+      "title_sim": 0.288,
+      "redundancy": 0.2282,
+      "coherence": 0.2323,
+      "order_continuity": 0.6637,
+      "mean_rel_pos": 0.4375,
+      "lead3_overlap": 0.4128,
+      "runtime_sec": 1.491
+    },
+    "TextRank + Position": {
+      "coverage": 0.7262,
+      "title_sim": 0.2945,
+      "redundancy": 0.2241,
+      "coherence": 0.2273,
+      "order_continuity": 0.6831,
+      "mean_rel_pos": 0.3789,
+      "lead3_overlap": 0.4665,
+      "runtime_sec": 1.491
+    },
+    "TextRank + MMR": {
+      "coverage": 0.7341,
+      "title_sim": 0.2878,
+      "redundancy": 0.1999,
+      "coherence": 0.2029,
+      "order_continuity": 0.6535,
+      "mean_rel_pos": 0.4382,
+      "lead3_overlap": 0.4114,
+      "runtime_sec": 1.491
+    },
+    "TextRank + Position + MMR": {
+      "coverage": 0.7331,
+      "title_sim": 0.2928,
+      "redundancy": 0.1965,
+      "coherence": 0.1996,
+      "order_continuity": 0.677,
+      "mean_rel_pos": 0.3726,
+      "lead3_overlap": 0.4789,
+      "runtime_sec": 1.491
+    },
+    "LexRank": {
+      "coverage": 0.722,
+      "title_sim": 0.2775,
+      "redundancy": 0.1786,
+      "coherence": 0.1814,
+      "order_continuity": 0.6608,
+      "mean_rel_pos": 0.4272,
+      "lead3_overlap": 0.4279,
+      "runtime_sec": 1.542
+    },
+    "LexRank + Position": {
+      "coverage": 0.722,
+      "title_sim": 0.2848,
+      "redundancy": 0.1808,
+      "coherence": 0.1833,
+      "order_continuity": 0.6808,
+      "mean_rel_pos": 0.3744,
+      "lead3_overlap": 0.4817,
+      "runtime_sec": 1.542
+    },
+    "LexRank + MMR": {
+      "coverage": 0.7241,
+      "title_sim": 0.2704,
+      "redundancy": 0.1511,
+      "coherence": 0.1539,
+      "order_continuity": 0.648,
+      "mean_rel_pos": 0.45,
+      "lead3_overlap": 0.3971,
+      "runtime_sec": 1.542
+    },
+    "LexRank + Position + MMR": {
+      "coverage": 0.7235,
+      "title_sim": 0.2805,
+      "redundancy": 0.1543,
+      "coherence": 0.1566,
+      "order_continuity": 0.6677,
+      "mean_rel_pos": 0.3775,
+      "lead3_overlap": 0.4767,
+      "runtime_sec": 1.542
+    },
+    "BERT": {
+      "coverage": 0.6849,
+      "title_sim": 0.2477,
+      "redundancy": 0.1322,
+      "coherence": 0.1333,
+      "order_continuity": 0.6644,
+      "mean_rel_pos": 0.4793,
+      "lead3_overlap": 0.3674,
+      "runtime_sec": 476.194
+    },
+    "BERT + Position": {
+      "coverage": 0.6852,
+      "title_sim": 0.2604,
+      "redundancy": 0.1342,
+      "coherence": 0.1338,
+      "order_continuity": 0.717,
+      "mean_rel_pos": 0.3615,
+      "lead3_overlap": 0.4637,
+      "runtime_sec": 476.194
+    },
+    "BERT + MMR": {
+      "coverage": 0.6866,
+      "title_sim": 0.2477,
+      "redundancy": 0.1254,
+      "coherence": 0.1262,
+      "order_continuity": 0.6607,
+      "mean_rel_pos": 0.4793,
+      "lead3_overlap": 0.3671,
+      "runtime_sec": 476.194
+    },
+    "BERT + Position + MMR": {
+      "coverage": 0.6861,
+      "title_sim": 0.2609,
+      "redundancy": 0.1268,
+      "coherence": 0.1266,
+      "order_continuity": 0.7185,
+      "mean_rel_pos": 0.355,
+      "lead3_overlap": 0.4721,
+      "runtime_sec": 476.194
+    },
+    "SBERT": {
+      "coverage": 0.684,
+      "title_sim": 0.2481,
+      "redundancy": 0.1424,
+      "coherence": 0.1445,
+      "order_continuity": 0.6639,
+      "mean_rel_pos": 0.4716,
+      "lead3_overlap": 0.3742,
+      "runtime_sec": 46.235
+    },
+    "SBERT + Position": {
+      "coverage": 0.6856,
+      "title_sim": 0.2582,
+      "redundancy": 0.1419,
+      "coherence": 0.1435,
+      "order_continuity": 0.6913,
+      "mean_rel_pos": 0.3819,
+      "lead3_overlap": 0.4486,
+      "runtime_sec": 46.235
+    },
+    "SBERT + MMR": {
+      "coverage": 0.6853,
+      "title_sim": 0.2478,
+      "redundancy": 0.1278,
+      "coherence": 0.1298,
+      "order_continuity": 0.6566,
+      "mean_rel_pos": 0.4732,
+      "lead3_overlap": 0.3718,
+      "runtime_sec": 46.235
+    },
+    "SBERT + Position + MMR": {
+      "coverage": 0.6864,
+      "title_sim": 0.2578,
+      "redundancy": 0.1297,
+      "coherence": 0.1302,
+      "order_continuity": 0.6945,
+      "mean_rel_pos": 0.3712,
+      "lead3_overlap": 0.46,
+      "runtime_sec": 46.235
+    }
+  },
+  "full_corpus_2400_native_space": {
+    "BERT": {
+      "coverage": 0.9666,
+      "title_sim": 0.7828,
+      "redundancy": 0.7999,
+      "coherence": 0.8018,
+      "order_continuity": 0.6644,
+      "mean_rel_pos": 0.4793,
+      "lead3_overlap": 0.3674
+    },
+    "BERT + Position": {
+      "coverage": 0.9655,
+      "title_sim": 0.7856,
+      "redundancy": 0.796,
+      "coherence": 0.798,
+      "order_continuity": 0.717,
+      "mean_rel_pos": 0.3615,
+      "lead3_overlap": 0.4637
+    },
+    "BERT + MMR": {
+      "coverage": 0.968,
+      "title_sim": 0.7838,
+      "redundancy": 0.7958,
+      "coherence": 0.7976,
+      "order_continuity": 0.6607,
+      "mean_rel_pos": 0.4793,
+      "lead3_overlap": 0.3671
+    },
+    "BERT + Position + MMR": {
+      "coverage": 0.9667,
+      "title_sim": 0.7865,
+      "redundancy": 0.7912,
+      "coherence": 0.7933,
+      "order_continuity": 0.7185,
+      "mean_rel_pos": 0.355,
+      "lead3_overlap": 0.4721
+    },
+    "SBERT": {
+      "coverage": 0.9054,
+      "title_sim": 0.6009,
+      "redundancy": 0.5867,
+      "coherence": 0.5909,
+      "order_continuity": 0.6639,
+      "mean_rel_pos": 0.4716,
+      "lead3_overlap": 0.3742
+    },
+    "SBERT + Position": {
+      "coverage": 0.9046,
+      "title_sim": 0.6075,
+      "redundancy": 0.5799,
+      "coherence": 0.5841,
+      "order_continuity": 0.6913,
+      "mean_rel_pos": 0.3819,
+      "lead3_overlap": 0.4486
+    },
+    "SBERT + MMR": {
+      "coverage": 0.9138,
+      "title_sim": 0.6044,
+      "redundancy": 0.5618,
+      "coherence": 0.566,
+      "order_continuity": 0.6566,
+      "mean_rel_pos": 0.4732,
+      "lead3_overlap": 0.3718
+    },
+    "SBERT + Position + MMR": {
+      "coverage": 0.9123,
+      "title_sim": 0.6104,
+      "redundancy": 0.5541,
+      "coherence": 0.5572,
+      "order_continuity": 0.6945,
+      "mean_rel_pos": 0.3712,
+      "lead3_overlap": 0.46
+    }
+  },
+  "eval_subset_45_tfidf_space": {
+    "Lead-3": {
+      "coverage": 0.5709,
+      "title_sim": 0.229,
+      "redundancy": 0.1073,
+      "coherence": 0.1183,
+      "order_continuity": 1.0,
+      "mean_rel_pos": 0.0893,
+      "lead3_overlap": 1.0,
+      "runtime_sec": 0.0
+    },
+    "TF-IDF": {
+      "coverage": 0.6723,
+      "title_sim": 0.2364,
+      "redundancy": 0.2526,
+      "coherence": 0.2467,
+      "order_continuity": 0.629,
+      "mean_rel_pos": 0.4493,
+      "lead3_overlap": 0.2741,
+      "runtime_sec": 0.022
+    },
+    "TF-IDF + Position": {
+      "coverage": 0.6731,
+      "title_sim": 0.2506,
+      "redundancy": 0.2436,
+      "coherence": 0.2404,
+      "order_continuity": 0.6441,
+      "mean_rel_pos": 0.3613,
+      "lead3_overlap": 0.3704,
+      "runtime_sec": 0.022
+    },
+    "TF-IDF + MMR": {
+      "coverage": 0.6871,
+      "title_sim": 0.2436,
+      "redundancy": 0.2101,
+      "coherence": 0.2136,
+      "order_continuity": 0.5975,
+      "mean_rel_pos": 0.4473,
+      "lead3_overlap": 0.2889,
+      "runtime_sec": 0.022
+    },
+    "TF-IDF + Position + MMR": {
+      "coverage": 0.6816,
+      "title_sim": 0.252,
+      "redundancy": 0.2157,
+      "coherence": 0.2276,
+      "order_continuity": 0.6385,
+      "mean_rel_pos": 0.3547,
+      "lead3_overlap": 0.3926,
+      "runtime_sec": 0.022
+    },
+    "TextRank": {
+      "coverage": 0.6799,
+      "title_sim": 0.2358,
+      "redundancy": 0.2294,
+      "coherence": 0.2306,
+      "order_continuity": 0.6333,
+      "mean_rel_pos": 0.4415,
+      "lead3_overlap": 0.2889,
+      "runtime_sec": 0.027
+    },
+    "TextRank + Position": {
+      "coverage": 0.676,
+      "title_sim": 0.2442,
+      "redundancy": 0.2361,
+      "coherence": 0.232,
+      "order_continuity": 0.6572,
+      "mean_rel_pos": 0.3698,
+      "lead3_overlap": 0.363,
+      "runtime_sec": 0.027
+    },
+    "TextRank + MMR": {
+      "coverage": 0.6864,
+      "title_sim": 0.234,
+      "redundancy": 0.2011,
+      "coherence": 0.2061,
+      "order_continuity": 0.6,
+      "mean_rel_pos": 0.4474,
+      "lead3_overlap": 0.3037,
+      "runtime_sec": 0.027
+    },
+    "TextRank + Position + MMR": {
+      "coverage": 0.684,
+      "title_sim": 0.2513,
+      "redundancy": 0.2036,
+      "coherence": 0.2165,
+      "order_continuity": 0.6184,
+      "mean_rel_pos": 0.359,
+      "lead3_overlap": 0.4074,
+      "runtime_sec": 0.027
+    },
+    "LexRank": {
+      "coverage": 0.6709,
+      "title_sim": 0.2415,
+      "redundancy": 0.1951,
+      "coherence": 0.2072,
+      "order_continuity": 0.5944,
+      "mean_rel_pos": 0.4174,
+      "lead3_overlap": 0.3407,
+      "runtime_sec": 0.028
+    },
+    "LexRank + Position": {
+      "coverage": 0.67,
+      "title_sim": 0.2466,
+      "redundancy": 0.1981,
+      "coherence": 0.2107,
+      "order_continuity": 0.6272,
+      "mean_rel_pos": 0.3517,
+      "lead3_overlap": 0.3926,
+      "runtime_sec": 0.028
+    },
+    "LexRank + MMR": {
+      "coverage": 0.6701,
+      "title_sim": 0.2275,
+      "redundancy": 0.1537,
+      "coherence": 0.1612,
+      "order_continuity": 0.5624,
+      "mean_rel_pos": 0.4578,
+      "lead3_overlap": 0.2667,
+      "runtime_sec": 0.028
+    },
+    "LexRank + Position + MMR": {
+      "coverage": 0.6733,
+      "title_sim": 0.2442,
+      "redundancy": 0.1699,
+      "coherence": 0.1799,
+      "order_continuity": 0.6185,
+      "mean_rel_pos": 0.3623,
+      "lead3_overlap": 0.3778,
+      "runtime_sec": 0.028
+    },
+    "BERT": {
+      "coverage": 0.6302,
+      "title_sim": 0.2109,
+      "redundancy": 0.1497,
+      "coherence": 0.1505,
+      "order_continuity": 0.5817,
+      "mean_rel_pos": 0.4979,
+      "lead3_overlap": 0.2222,
+      "runtime_sec": 4.122
+    },
+    "BERT + Position": {
+      "coverage": 0.6284,
+      "title_sim": 0.2188,
+      "redundancy": 0.1536,
+      "coherence": 0.1479,
+      "order_continuity": 0.6696,
+      "mean_rel_pos": 0.3502,
+      "lead3_overlap": 0.3407,
+      "runtime_sec": 4.122
+    },
+    "BERT + MMR": {
+      "coverage": 0.6287,
+      "title_sim": 0.2072,
+      "redundancy": 0.134,
+      "coherence": 0.1381,
+      "order_continuity": 0.6092,
+      "mean_rel_pos": 0.4889,
+      "lead3_overlap": 0.2222,
+      "runtime_sec": 4.122
+    },
+    "BERT + Position + MMR": {
+      "coverage": 0.6258,
+      "title_sim": 0.2205,
+      "redundancy": 0.1376,
+      "coherence": 0.1356,
+      "order_continuity": 0.6697,
+      "mean_rel_pos": 0.3453,
+      "lead3_overlap": 0.363,
+      "runtime_sec": 4.122
+    },
+    "SBERT": {
+      "coverage": 0.6281,
+      "title_sim": 0.2007,
+      "redundancy": 0.1506,
+      "coherence": 0.1461,
+      "order_continuity": 0.6183,
+      "mean_rel_pos": 0.4696,
+      "lead3_overlap": 0.237,
+      "runtime_sec": 0.974
+    },
+    "SBERT + Position": {
+      "coverage": 0.6282,
+      "title_sim": 0.2136,
+      "redundancy": 0.1601,
+      "coherence": 0.154,
+      "order_continuity": 0.6877,
+      "mean_rel_pos": 0.3699,
+      "lead3_overlap": 0.2963,
+      "runtime_sec": 0.974
+    },
+    "SBERT + MMR": {
+      "coverage": 0.6321,
+      "title_sim": 0.1922,
+      "redundancy": 0.1333,
+      "coherence": 0.1369,
+      "order_continuity": 0.6326,
+      "mean_rel_pos": 0.4681,
+      "lead3_overlap": 0.2222,
+      "runtime_sec": 0.974
+    },
+    "SBERT + Position + MMR": {
+      "coverage": 0.6222,
+      "title_sim": 0.2123,
+      "redundancy": 0.1376,
+      "coherence": 0.1332,
+      "order_continuity": 0.6882,
+      "mean_rel_pos": 0.3617,
+      "lead3_overlap": 0.3037,
+      "runtime_sec": 0.974
+    }
+  },
+  "eval_subset_45_native_space": {
+    "BERT": {
+      "coverage": 0.9587,
+      "title_sim": 0.7813,
+      "redundancy": 0.8134,
+      "coherence": 0.8134,
+      "order_continuity": 0.5817,
+      "mean_rel_pos": 0.4979,
+      "lead3_overlap": 0.2222
+    },
+    "BERT + Position": {
+      "coverage": 0.9581,
+      "title_sim": 0.7828,
+      "redundancy": 0.808,
+      "coherence": 0.8056,
+      "order_continuity": 0.6696,
+      "mean_rel_pos": 0.3502,
+      "lead3_overlap": 0.3407
+    },
+    "BERT + MMR": {
+      "coverage": 0.9612,
+      "title_sim": 0.7812,
+      "redundancy": 0.8058,
+      "coherence": 0.808,
+      "order_continuity": 0.6092,
+      "mean_rel_pos": 0.4889,
+      "lead3_overlap": 0.2222
+    },
+    "BERT + Position + MMR": {
+      "coverage": 0.9597,
+      "title_sim": 0.7857,
+      "redundancy": 0.801,
+      "coherence": 0.8002,
+      "order_continuity": 0.6697,
+      "mean_rel_pos": 0.3453,
+      "lead3_overlap": 0.363
+    },
+    "SBERT": {
+      "coverage": 0.8942,
+      "title_sim": 0.5497,
+      "redundancy": 0.6201,
+      "coherence": 0.6199,
+      "order_continuity": 0.6183,
+      "mean_rel_pos": 0.4696,
+      "lead3_overlap": 0.237
+    },
+    "SBERT + Position": {
+      "coverage": 0.8903,
+      "title_sim": 0.5576,
+      "redundancy": 0.619,
+      "coherence": 0.6189,
+      "order_continuity": 0.6877,
+      "mean_rel_pos": 0.3699,
+      "lead3_overlap": 0.2963
+    },
+    "SBERT + MMR": {
+      "coverage": 0.9068,
+      "title_sim": 0.556,
+      "redundancy": 0.5812,
+      "coherence": 0.5857,
+      "order_continuity": 0.6326,
+      "mean_rel_pos": 0.4681,
+      "lead3_overlap": 0.2222
+    },
+    "SBERT + Position + MMR": {
+      "coverage": 0.9021,
+      "title_sim": 0.5652,
+      "redundancy": 0.5868,
+      "coherence": 0.5856,
+      "order_continuity": 0.6882,
+      "mean_rel_pos": 0.3617,
+      "lead3_overlap": 0.3037
+    }
+  },
+  "robustness_experiments_eval45": {
+    "k=3": {
+      "Lead-k": {
+        "coverage": 0.5709,
+        "title_sim": 0.229,
+        "redundancy": 0.1073,
+        "coherence": 0.1183,
+        "order_continuity": 1.0,
+        "mean_rel_pos": 0.0893,
+        "lead3_overlap": 1.0
+      },
+      "TF-IDF": {
+        "coverage": 0.6723,
+        "title_sim": 0.2364,
+        "redundancy": 0.2526,
+        "coherence": 0.2467,
+        "order_continuity": 0.629,
+        "mean_rel_pos": 0.4493,
+        "lead3_overlap": 0.2741
+      },
+      "TF-IDF + Position + MMR": {
+        "coverage": 0.6816,
+        "title_sim": 0.252,
+        "redundancy": 0.2157,
+        "coherence": 0.2276,
+        "order_continuity": 0.6385,
+        "mean_rel_pos": 0.3547,
+        "lead3_overlap": 0.3926
+      },
+      "TextRank": {
+        "coverage": 0.6799,
+        "title_sim": 0.2358,
+        "redundancy": 0.2294,
+        "coherence": 0.2306,
+        "order_continuity": 0.6333,
+        "mean_rel_pos": 0.4415,
+        "lead3_overlap": 0.2889
+      },
+      "TextRank + Position + MMR": {
+        "coverage": 0.684,
+        "title_sim": 0.2513,
+        "redundancy": 0.2036,
+        "coherence": 0.2165,
+        "order_continuity": 0.6184,
+        "mean_rel_pos": 0.359,
+        "lead3_overlap": 0.4074
+      },
+      "LexRank": {
+        "coverage": 0.6709,
+        "title_sim": 0.2415,
+        "redundancy": 0.1951,
+        "coherence": 0.2072,
+        "order_continuity": 0.5944,
+        "mean_rel_pos": 0.4174,
+        "lead3_overlap": 0.3407
+      },
+      "LexRank + Position + MMR": {
+        "coverage": 0.6733,
+        "title_sim": 0.2442,
+        "redundancy": 0.1699,
+        "coherence": 0.1799,
+        "order_continuity": 0.6185,
+        "mean_rel_pos": 0.3623,
+        "lead3_overlap": 0.3778
+      }
+    },
+    "k=5": {
+      "Lead-k": {
+        "coverage": 0.6891,
+        "title_sim": 0.2621,
+        "redundancy": 0.082,
+        "coherence": 0.0996,
+        "order_continuity": 1.0,
+        "mean_rel_pos": 0.1786,
+        "lead3_overlap": 0.6
+      },
+      "TF-IDF": {
+        "coverage": 0.7611,
+        "title_sim": 0.2612,
+        "redundancy": 0.1944,
+        "coherence": 0.2029,
+        "order_continuity": 0.7244,
+        "mean_rel_pos": 0.4811,
+        "lead3_overlap": 0.2533
+      },
+      "TF-IDF + Position + MMR": {
+        "coverage": 0.771,
+        "title_sim": 0.2667,
+        "redundancy": 0.1707,
+        "coherence": 0.1763,
+        "order_continuity": 0.7372,
+        "mean_rel_pos": 0.3969,
+        "lead3_overlap": 0.3244
+      },
+      "TextRank": {
+        "coverage": 0.766,
+        "title_sim": 0.2534,
+        "redundancy": 0.1831,
+        "coherence": 0.193,
+        "order_continuity": 0.7253,
+        "mean_rel_pos": 0.4649,
+        "lead3_overlap": 0.2667
+      },
+      "TextRank + Position + MMR": {
+        "coverage": 0.7744,
+        "title_sim": 0.2609,
+        "redundancy": 0.1647,
+        "coherence": 0.1728,
+        "order_continuity": 0.7386,
+        "mean_rel_pos": 0.3972,
+        "lead3_overlap": 0.3333
+      },
+      "LexRank": {
+        "coverage": 0.7616,
+        "title_sim": 0.2452,
+        "redundancy": 0.161,
+        "coherence": 0.1695,
+        "order_continuity": 0.7284,
+        "mean_rel_pos": 0.4314,
+        "lead3_overlap": 0.28
+      },
+      "LexRank + Position + MMR": {
+        "coverage": 0.7692,
+        "title_sim": 0.244,
+        "redundancy": 0.1353,
+        "coherence": 0.146,
+        "order_continuity": 0.7241,
+        "mean_rel_pos": 0.3957,
+        "lead3_overlap": 0.3244
+      }
+    },
+    "ratio=20%": {
+      "Lead-k": {
+        "coverage": 0.6047,
+        "title_sim": 0.2387,
+        "redundancy": 0.1111,
+        "coherence": 0.1209,
+        "order_continuity": 1.0,
+        "mean_rel_pos": 0.0826,
+        "lead3_overlap": 0.7695
+      },
+      "TF-IDF": {
+        "coverage": 0.6924,
+        "title_sim": 0.2571,
+        "redundancy": 0.2437,
+        "coherence": 0.2499,
+        "order_continuity": 0.6868,
+        "mean_rel_pos": 0.4336,
+        "lead3_overlap": 0.3012
+      },
+      "TF-IDF + Position + MMR": {
+        "coverage": 0.7057,
+        "title_sim": 0.2583,
+        "redundancy": 0.2122,
+        "coherence": 0.2161,
+        "order_continuity": 0.7209,
+        "mean_rel_pos": 0.355,
+        "lead3_overlap": 0.3598
+      },
+      "TextRank": {
+        "coverage": 0.6997,
+        "title_sim": 0.2464,
+        "redundancy": 0.2162,
+        "coherence": 0.2161,
+        "order_continuity": 0.6848,
+        "mean_rel_pos": 0.4265,
+        "lead3_overlap": 0.2945
+      },
+      "TextRank + Position + MMR": {
+        "coverage": 0.7109,
+        "title_sim": 0.2593,
+        "redundancy": 0.1855,
+        "coherence": 0.1901,
+        "order_continuity": 0.7035,
+        "mean_rel_pos": 0.3591,
+        "lead3_overlap": 0.367
+      },
+      "LexRank": {
+        "coverage": 0.6926,
+        "title_sim": 0.2462,
+        "redundancy": 0.1838,
+        "coherence": 0.1862,
+        "order_continuity": 0.6804,
+        "mean_rel_pos": 0.4026,
+        "lead3_overlap": 0.3281
+      },
+      "LexRank + Position + MMR": {
+        "coverage": 0.6963,
+        "title_sim": 0.2562,
+        "redundancy": 0.1536,
+        "coherence": 0.1568,
+        "order_continuity": 0.6824,
+        "mean_rel_pos": 0.361,
+        "lead3_overlap": 0.3577
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "note": "SHA-256 (LF line endings) of the two INPUT files. They must never change.",
+  "ikon_dataset_raw.json": "bd5d4cf2fad85131b16409cb623485951a51711f8841ca70ffda3aaa0faa9171",
+  "reference_summaries.json": "4ac7f38db1d2560a96374948622cf9d36134ecb51e1b1fdd72a586810f9eeefb"
+}

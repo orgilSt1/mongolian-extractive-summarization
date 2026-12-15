@@ -1,0 +1,44 @@
+2026-11-29 00:12:18,569 [INFO] Loading cleaned dataset, dev subset, and evaluation subset...
+2026-11-29 00:12:18,739 [INFO] Building Corpus-level IDF table across 2,400 articles...
+2026-11-29 00:12:19,973 [INFO] Step 1: Running Development Subset (30 articles) Hyperparameter Tuning...
+2026-11-29 00:12:20,106 [INFO] Saved dev hyperparameter tuning to runs\20261129_001203\dev_tuning.json
+2026-11-29 00:12:20,106 [INFO] Dynamically applying dev-tuned hyperparameters: idf_mode=corpus_idf, tau=0.1, alpha=0.2, lambda=0.7
+2026-11-29 00:12:20,115 [INFO] Step 2: Running Full Corpus Experiments (2,400 articles, use_neural=True)...
+2026-11-29 00:12:20,123 [INFO] Loading Mongolian BERT: tugstugi/bert-base-mongolian-cased ...
+2026-11-29 00:12:34,699 [INFO] Mongolian BERT encoding complete: {'model_name': 'tugstugi/bert-base-mongolian-cased', 'tokenizer_class': 'AlbertTokenizer', 'tokenizer_is_fast': False, 'pooling': 'mean_masked', 'max_length': 256, 'n_sentences': 55434, 'sentences_sha256': 'b02afd93a4e425e722c2b4eeddc0d83391adacc1695353e52f7426f7e44b3e6d', 'embedding_dim': 768, 'device': 'cuda', 'vocab_resized_from': 32000, 'batch_size': 32, 'runtime_sec': 475.804, 'sents_per_sec': 116.51, 'peak_memory_mb': 651.28, 'library_versions': {'python': '3.11.0', 'numpy': '2.3.3', 'torch': '2.7.1+cu118', 'transformers': '4.57.3', 'sentence_transformers': '5.7.0', 'tokenizers': '0.22.1', 'sentencepiece': '0.2.1'}, 'cached': True, 'cache_file': 'bert_full_55434.npz'}
+2026-11-29 00:12:34,699 [INFO] Loading Mongolian SBERT: gmunkhtur/paraphrase-mongolian-minilm-mn_v2 ...
+2026-11-29 00:12:45,932 [INFO] Mongolian SBERT encoding complete: {'model_name': 'gmunkhtur/paraphrase-mongolian-minilm-mn_v2', 'tokenizer_class': 'BertTokenizerFast', 'tokenizer_is_fast': True, 'pooling': 'sentence_transformer_mean', 'max_length': 128, 'n_sentences': 55434, 'sentences_sha256': 'b02afd93a4e425e722c2b4eeddc0d83391adacc1695353e52f7426f7e44b3e6d', 'embedding_dim': 384, 'device': 'cuda', 'batch_size': 64, 'runtime_sec': 45.947, 'sents_per_sec': 1206.48, 'peak_memory_mb': 407.01, 'library_versions': {'python': '3.11.0', 'numpy': '2.3.3', 'torch': '2.7.1+cu118', 'transformers': '4.57.3', 'sentence_transformers': '5.7.0', 'tokenizers': '0.22.1', 'sentencepiece': '0.2.1'}, 'cached': True, 'cache_file': 'sbert_full_55434.npz'}
+2026-11-29 00:13:07,964 [INFO] Step 3: Running Evaluation Subset Experiments (45 articles)...
+2026-11-29 00:13:07,966 [INFO] Loading Mongolian BERT: tugstugi/bert-base-mongolian-cased ...
+2026-11-29 00:13:12,049 [INFO] Mongolian BERT encoding complete: {'model_name': 'tugstugi/bert-base-mongolian-cased', 'tokenizer_class': 'AlbertTokenizer', 'tokenizer_is_fast': False, 'pooling': 'mean_masked', 'max_length': 256, 'n_sentences': 1066, 'sentences_sha256': '562baa477e97e24e7ad6f4e01002b7f6b156a09c717ba2b5d4440c6d1fa21f92', 'embedding_dim': 768, 'device': 'cuda', 'vocab_resized_from': 32000, 'batch_size': 32, 'runtime_sec': 4.115, 'sents_per_sec': 259.07, 'peak_memory_mb': 12.62, 'library_versions': {'python': '3.11.0', 'numpy': '2.3.3', 'torch': '2.7.1+cu118', 'transformers': '4.57.3', 'sentence_transformers': '5.7.0', 'tokenizers': '0.22.1', 'sentencepiece': '0.2.1'}, 'cached': True, 'cache_file': 'bert_eval45_1066.npz'}
+2026-11-29 00:13:12,050 [INFO] Loading Mongolian SBERT: gmunkhtur/paraphrase-mongolian-minilm-mn_v2 ...
+2026-11-29 00:13:20,661 [INFO] Mongolian SBERT encoding complete: {'model_name': 'gmunkhtur/paraphrase-mongolian-minilm-mn_v2', 'tokenizer_class': 'BertTokenizerFast', 'tokenizer_is_fast': True, 'pooling': 'sentence_transformer_mean', 'max_length': 128, 'n_sentences': 1066, 'sentences_sha256': '562baa477e97e24e7ad6f4e01002b7f6b156a09c717ba2b5d4440c6d1fa21f92', 'embedding_dim': 384, 'device': 'cuda', 'batch_size': 64, 'runtime_sec': 0.969, 'sents_per_sec': 1099.81, 'peak_memory_mb': 7.9, 'library_versions': {'python': '3.11.0', 'numpy': '2.3.3', 'torch': '2.7.1+cu118', 'transformers': '4.57.3', 'sentence_transformers': '5.7.0', 'tokenizers': '0.22.1', 'sentencepiece': '0.2.1'}, 'cached': True, 'cache_file': 'sbert_eval45_1066.npz'}
+2026-11-29 00:13:21,064 [INFO] Step 4: Computing Statistical Distributions & Paired Wilcoxon/Holm Tests...
+2026-11-29 00:13:28,805 [INFO] Step 5: Extracting 12 Representative Qualitative Examples...
+2026-11-29 00:13:28,805 [INFO] Step 6: Running Robustness Experiments across k=3, k=5, and 20% compression ratio...
+2026-11-29 00:13:29,403 [INFO] ======================================================================================================================
+2026-11-29 00:13:29,404 [INFO] Method                     | Coverage | TitleSim |  Redund. |   Coher. | OrderCont |   RelPos |  Lead3% | Time(s)
+2026-11-29 00:13:29,404 [INFO] ----------------------------------------------------------------------------------------------------------------------
+2026-11-29 00:13:29,405 [INFO] Lead-3                     |   0.6488 |   0.2727 |   0.1064 |   0.1076 |    1.0000 |   0.1428 |  100.0% |    0.01
+2026-11-29 00:13:29,405 [INFO] TF-IDF                     |   0.7223 |   0.2846 |   0.2431 |   0.2471 |    0.6719 |   0.4392 |   41.0% |    1.25
+2026-11-29 00:13:29,405 [INFO] TF-IDF + Position          |   0.7228 |   0.2914 |   0.2375 |   0.2408 |    0.6877 |   0.3827 |   46.5% |    1.25
+2026-11-29 00:13:29,405 [INFO] TF-IDF + MMR               |   0.7313 |   0.2868 |   0.2158 |   0.2185 |    0.6608 |   0.4362 |   41.3% |    1.25
+2026-11-29 00:13:29,406 [INFO] TF-IDF + Position + MMR    |   0.7306 |   0.2928 |   0.2106 |   0.2135 |    0.6827 |   0.3727 |   47.8% |    1.25
+2026-11-29 00:13:29,406 [INFO] TextRank                   |   0.7265 |   0.2880 |   0.2282 |   0.2323 |    0.6637 |   0.4375 |   41.3% |    1.49
+2026-11-29 00:13:29,407 [INFO] TextRank + Position        |   0.7262 |   0.2945 |   0.2241 |   0.2273 |    0.6831 |   0.3789 |   46.7% |    1.49
+2026-11-29 00:13:29,407 [INFO] TextRank + MMR             |   0.7341 |   0.2878 |   0.1999 |   0.2029 |    0.6535 |   0.4382 |   41.1% |    1.49
+2026-11-29 00:13:29,407 [INFO] TextRank + Position + MMR  |   0.7331 |   0.2928 |   0.1965 |   0.1996 |    0.6770 |   0.3726 |   47.9% |    1.49
+2026-11-29 00:13:29,408 [INFO] LexRank                    |   0.7220 |   0.2775 |   0.1786 |   0.1814 |    0.6608 |   0.4272 |   42.8% |    1.54
+2026-11-29 00:13:29,408 [INFO] LexRank + Position         |   0.7220 |   0.2848 |   0.1808 |   0.1833 |    0.6808 |   0.3744 |   48.2% |    1.54
+2026-11-29 00:13:29,408 [INFO] LexRank + MMR              |   0.7241 |   0.2704 |   0.1511 |   0.1539 |    0.6480 |   0.4500 |   39.7% |    1.54
+2026-11-29 00:13:29,413 [INFO] LexRank + Position + MMR   |   0.7235 |   0.2805 |   0.1543 |   0.1566 |    0.6677 |   0.3775 |   47.7% |    1.54
+2026-11-29 00:13:29,414 [INFO] BERT                       |   0.6849 |   0.2477 |   0.1322 |   0.1333 |    0.6644 |   0.4793 |   36.7% |  476.19
+2026-11-29 00:13:29,424 [INFO] BERT + Position            |   0.6852 |   0.2604 |   0.1342 |   0.1338 |    0.7170 |   0.3615 |   46.4% |  476.19
+2026-11-29 00:13:29,425 [INFO] BERT + MMR                 |   0.6866 |   0.2477 |   0.1254 |   0.1262 |    0.6607 |   0.4793 |   36.7% |  476.19
+2026-11-29 00:13:29,427 [INFO] BERT + Position + MMR      |   0.6861 |   0.2609 |   0.1268 |   0.1266 |    0.7185 |   0.3550 |   47.2% |  476.19
+2026-11-29 00:13:29,427 [INFO] SBERT                      |   0.6840 |   0.2481 |   0.1424 |   0.1445 |    0.6639 |   0.4716 |   37.4% |   46.23
+2026-11-29 00:13:29,427 [INFO] SBERT + Position           |   0.6856 |   0.2582 |   0.1419 |   0.1435 |    0.6913 |   0.3819 |   44.9% |   46.23
+2026-11-29 00:13:29,427 [INFO] SBERT + MMR                |   0.6853 |   0.2478 |   0.1278 |   0.1298 |    0.6566 |   0.4732 |   37.2% |   46.23
+2026-11-29 00:13:29,427 [INFO] SBERT + Position + MMR     |   0.6864 |   0.2578 |   0.1297 |   0.1302 |    0.6945 |   0.3712 |   46.0% |   46.23
+2026-11-29 00:13:29,427 [INFO] ======================================================================================================================
+2026-11-29 00:13:29,427 [INFO] All experiment artifacts saved to runs\20261129_001203 (Log: runs\20261129_001203\run_tuned_20261129_001206.log)

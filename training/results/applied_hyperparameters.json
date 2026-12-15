@@ -1,0 +1,15 @@
+{
+  "params_mode": "tuned",
+  "tfidf_idf_mode": "corpus_idf",
+  "lexrank_threshold_tau": 0.1,
+  "position_alpha": 0.2,
+  "mmr_lambda": 0.7,
+  "k": 3,
+  "dev_selected": {
+    "tfidf_idf_mode": "corpus_idf",
+    "lexrank_threshold_tau": 0.1,
+    "position_alpha_primary": 0.2,
+    "position_alpha_secondary": 0.35,
+    "mmr_lambda": 0.7
+  }
+}

@@ -1,0 +1,4831 @@
+{
+  "eval_subset_45_selections": {
+    "2210": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        4
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        4
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "TextRank": [
+        0,
+        1,
+        4
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        4
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        3
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "BERT": [
+        0,
+        1,
+        2
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        2
+      ],
+      "BERT + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "SBERT": [
+        0,
+        1,
+        2
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        2
+      ],
+      "SBERT + MMR": [
+        0,
+        1,
+        2
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        2
+      ]
+    },
+    "2122": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        2,
+        6,
+        21
+      ],
+      "TF-IDF + Position": [
+        1,
+        2,
+        6
+      ],
+      "TF-IDF + MMR": [
+        2,
+        6,
+        21
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        2,
+        21
+      ],
+      "TextRank": [
+        1,
+        2,
+        6
+      ],
+      "TextRank + Position": [
+        1,
+        2,
+        6
+      ],
+      "TextRank + MMR": [
+        2,
+        6,
+        21
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        2,
+        21
+      ],
+      "LexRank": [
+        1,
+        2,
+        19
+      ],
+      "LexRank + Position": [
+        1,
+        2,
+        6
+      ],
+      "LexRank + MMR": [
+        2,
+        6,
+        19
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        2,
+        19
+      ],
+      "BERT": [
+        2,
+        4,
+        6
+      ],
+      "BERT + Position": [
+        2,
+        4,
+        6
+      ],
+      "BERT + MMR": [
+        2,
+        4,
+        6
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "SBERT": [
+        2,
+        4,
+        6
+      ],
+      "SBERT + Position": [
+        2,
+        4,
+        6
+      ],
+      "SBERT + MMR": [
+        2,
+        4,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        2,
+        4,
+        6
+      ]
+    },
+    "2503": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        8,
+        11
+      ],
+      "TF-IDF + Position": [
+        1,
+        8,
+        11
+      ],
+      "TF-IDF + MMR": [
+        1,
+        8,
+        11
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        8,
+        11
+      ],
+      "TextRank": [
+        1,
+        8,
+        11
+      ],
+      "TextRank + Position": [
+        1,
+        8,
+        11
+      ],
+      "TextRank + MMR": [
+        1,
+        8,
+        11
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        8,
+        11
+      ],
+      "LexRank": [
+        1,
+        8,
+        11
+      ],
+      "LexRank + Position": [
+        1,
+        8,
+        11
+      ],
+      "LexRank + MMR": [
+        1,
+        8,
+        11
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        8,
+        11
+      ],
+      "BERT": [
+        1,
+        11,
+        13
+      ],
+      "BERT + Position": [
+        1,
+        3,
+        11
+      ],
+      "BERT + MMR": [
+        1,
+        11,
+        13
+      ],
+      "BERT + Position + MMR": [
+        1,
+        3,
+        11
+      ],
+      "SBERT": [
+        1,
+        8,
+        13
+      ],
+      "SBERT + Position": [
+        1,
+        3,
+        8
+      ],
+      "SBERT + MMR": [
+        1,
+        8,
+        11
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        6,
+        8
+      ]
+    },
+    "2599": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        23,
+        25,
+        42
+      ],
+      "TF-IDF + Position": [
+        18,
+        23,
+        25
+      ],
+      "TF-IDF + MMR": [
+        18,
+        23,
+        42
+      ],
+      "TF-IDF + Position + MMR": [
+        18,
+        23,
+        25
+      ],
+      "TextRank": [
+        23,
+        25,
+        42
+      ],
+      "TextRank + Position": [
+        23,
+        25,
+        42
+      ],
+      "TextRank + MMR": [
+        23,
+        25,
+        42
+      ],
+      "TextRank + Position + MMR": [
+        18,
+        23,
+        42
+      ],
+      "LexRank": [
+        23,
+        25,
+        42
+      ],
+      "LexRank + Position": [
+        23,
+        25,
+        42
+      ],
+      "LexRank + MMR": [
+        23,
+        25,
+        27
+      ],
+      "LexRank + Position + MMR": [
+        23,
+        25,
+        27
+      ],
+      "BERT": [
+        5,
+        24,
+        25
+      ],
+      "BERT + Position": [
+        5,
+        10,
+        25
+      ],
+      "BERT + MMR": [
+        5,
+        24,
+        25
+      ],
+      "BERT + Position + MMR": [
+        1,
+        5,
+        25
+      ],
+      "SBERT": [
+        19,
+        24,
+        26
+      ],
+      "SBERT + Position": [
+        19,
+        24,
+        26
+      ],
+      "SBERT + MMR": [
+        19,
+        24,
+        26
+      ],
+      "SBERT + Position + MMR": [
+        8,
+        19,
+        24
+      ]
+    },
+    "1643": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        3,
+        8
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        3
+      ],
+      "TF-IDF + MMR": [
+        1,
+        3,
+        8
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TextRank": [
+        1,
+        3,
+        8
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + MMR": [
+        1,
+        3,
+        8
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "LexRank": [
+        1,
+        3,
+        4
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        3
+      ],
+      "LexRank + MMR": [
+        0,
+        3,
+        7
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "BERT": [
+        0,
+        1,
+        3
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        3
+      ],
+      "BERT + MMR": [
+        0,
+        1,
+        3
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "SBERT": [
+        1,
+        3,
+        8
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        3
+      ],
+      "SBERT + MMR": [
+        1,
+        3,
+        7
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        3,
+        4
+      ]
+    },
+    "1655": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        4,
+        5,
+        6
+      ],
+      "TF-IDF + Position": [
+        4,
+        5,
+        6
+      ],
+      "TF-IDF + MMR": [
+        4,
+        5,
+        6
+      ],
+      "TF-IDF + Position + MMR": [
+        4,
+        5,
+        6
+      ],
+      "TextRank": [
+        4,
+        5,
+        6
+      ],
+      "TextRank + Position": [
+        4,
+        5,
+        6
+      ],
+      "TextRank + MMR": [
+        4,
+        5,
+        6
+      ],
+      "TextRank + Position + MMR": [
+        4,
+        5,
+        6
+      ],
+      "LexRank": [
+        5,
+        6,
+        9
+      ],
+      "LexRank + Position": [
+        5,
+        6,
+        9
+      ],
+      "LexRank + MMR": [
+        6,
+        9,
+        15
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        6,
+        9
+      ],
+      "BERT": [
+        12,
+        14,
+        15
+      ],
+      "BERT + Position": [
+        5,
+        12,
+        14
+      ],
+      "BERT + MMR": [
+        12,
+        14,
+        15
+      ],
+      "BERT + Position + MMR": [
+        5,
+        12,
+        14
+      ],
+      "SBERT": [
+        5,
+        6,
+        14
+      ],
+      "SBERT + Position": [
+        4,
+        5,
+        6
+      ],
+      "SBERT + MMR": [
+        4,
+        5,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        4,
+        5,
+        6
+      ]
+    },
+    "2418": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        3,
+        5,
+        7
+      ],
+      "TF-IDF + Position": [
+        0,
+        3,
+        5
+      ],
+      "TF-IDF + MMR": [
+        0,
+        3,
+        5
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TextRank": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "LexRank": [
+        0,
+        1,
+        3
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        3
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        3
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "BERT": [
+        1,
+        2,
+        3
+      ],
+      "BERT + Position": [
+        1,
+        2,
+        3
+      ],
+      "BERT + MMR": [
+        1,
+        2,
+        3
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        3
+      ],
+      "SBERT": [
+        1,
+        3,
+        4
+      ],
+      "SBERT + Position": [
+        1,
+        3,
+        4
+      ],
+      "SBERT + MMR": [
+        1,
+        3,
+        4
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        3,
+        4
+      ]
+    },
+    "2379": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        12,
+        16,
+        20
+      ],
+      "TF-IDF + Position": [
+        12,
+        16,
+        20
+      ],
+      "TF-IDF + MMR": [
+        12,
+        16,
+        20
+      ],
+      "TF-IDF + Position + MMR": [
+        5,
+        12,
+        20
+      ],
+      "TextRank": [
+        12,
+        16,
+        20
+      ],
+      "TextRank + Position": [
+        12,
+        16,
+        20
+      ],
+      "TextRank + MMR": [
+        12,
+        16,
+        20
+      ],
+      "TextRank + Position + MMR": [
+        12,
+        16,
+        20
+      ],
+      "LexRank": [
+        12,
+        20,
+        23
+      ],
+      "LexRank + Position": [
+        5,
+        12,
+        20
+      ],
+      "LexRank + MMR": [
+        12,
+        20,
+        23
+      ],
+      "LexRank + Position + MMR": [
+        5,
+        12,
+        20
+      ],
+      "BERT": [
+        7,
+        12,
+        27
+      ],
+      "BERT + Position": [
+        4,
+        7,
+        12
+      ],
+      "BERT + MMR": [
+        7,
+        12,
+        27
+      ],
+      "BERT + Position + MMR": [
+        4,
+        7,
+        12
+      ],
+      "SBERT": [
+        13,
+        16,
+        20
+      ],
+      "SBERT + Position": [
+        5,
+        13,
+        16
+      ],
+      "SBERT + MMR": [
+        13,
+        16,
+        20
+      ],
+      "SBERT + Position + MMR": [
+        5,
+        13,
+        16
+      ]
+    },
+    "1723": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        5
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        5
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "LexRank": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        0,
+        3,
+        9
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT": [
+        1,
+        5,
+        10
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        5
+      ],
+      "BERT + MMR": [
+        1,
+        5,
+        11
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        5
+      ],
+      "SBERT": [
+        1,
+        5,
+        10
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        5
+      ],
+      "SBERT + MMR": [
+        0,
+        5,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        5
+      ]
+    },
+    "1778": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        3,
+        11,
+        13
+      ],
+      "TF-IDF + Position": [
+        3,
+        11,
+        13
+      ],
+      "TF-IDF + MMR": [
+        3,
+        11,
+        13
+      ],
+      "TF-IDF + Position + MMR": [
+        3,
+        11,
+        13
+      ],
+      "TextRank": [
+        3,
+        11,
+        13
+      ],
+      "TextRank + Position": [
+        3,
+        11,
+        13
+      ],
+      "TextRank + MMR": [
+        3,
+        11,
+        13
+      ],
+      "TextRank + Position + MMR": [
+        3,
+        11,
+        13
+      ],
+      "LexRank": [
+        5,
+        11,
+        13
+      ],
+      "LexRank + Position": [
+        3,
+        5,
+        13
+      ],
+      "LexRank + MMR": [
+        5,
+        11,
+        13
+      ],
+      "LexRank + Position + MMR": [
+        3,
+        5,
+        13
+      ],
+      "BERT": [
+        5,
+        13,
+        25
+      ],
+      "BERT + Position": [
+        1,
+        2,
+        5
+      ],
+      "BERT + MMR": [
+        5,
+        13,
+        25
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        5
+      ],
+      "SBERT": [
+        3,
+        5,
+        25
+      ],
+      "SBERT + Position": [
+        0,
+        3,
+        5
+      ],
+      "SBERT + MMR": [
+        3,
+        5,
+        25
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        2,
+        3
+      ]
+    },
+    "428": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        2,
+        3,
+        4
+      ],
+      "TF-IDF + Position": [
+        1,
+        2,
+        4
+      ],
+      "TF-IDF + MMR": [
+        2,
+        3,
+        4
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "TextRank": [
+        2,
+        3,
+        4
+      ],
+      "TextRank + Position": [
+        1,
+        2,
+        4
+      ],
+      "TextRank + MMR": [
+        2,
+        3,
+        4
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "LexRank": [
+        1,
+        2,
+        3
+      ],
+      "LexRank + Position": [
+        1,
+        2,
+        3
+      ],
+      "LexRank + MMR": [
+        1,
+        3,
+        4
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        2,
+        3
+      ],
+      "BERT": [
+        0,
+        1,
+        2
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        2
+      ],
+      "BERT + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "SBERT": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + Position": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + MMR": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        2,
+        3
+      ]
+    },
+    "445": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        4,
+        5,
+        7
+      ],
+      "TF-IDF + Position": [
+        4,
+        5,
+        7
+      ],
+      "TF-IDF + MMR": [
+        4,
+        5,
+        7
+      ],
+      "TF-IDF + Position + MMR": [
+        4,
+        5,
+        7
+      ],
+      "TextRank": [
+        4,
+        5,
+        7
+      ],
+      "TextRank + Position": [
+        4,
+        5,
+        7
+      ],
+      "TextRank + MMR": [
+        1,
+        2,
+        7
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        2,
+        7
+      ],
+      "LexRank": [
+        1,
+        10,
+        11
+      ],
+      "LexRank + Position": [
+        1,
+        2,
+        4
+      ],
+      "LexRank + MMR": [
+        1,
+        4,
+        10
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "BERT": [
+        1,
+        7,
+        15
+      ],
+      "BERT + Position": [
+        1,
+        7,
+        15
+      ],
+      "BERT + MMR": [
+        1,
+        7,
+        15
+      ],
+      "BERT + Position + MMR": [
+        1,
+        7,
+        15
+      ],
+      "SBERT": [
+        1,
+        4,
+        7
+      ],
+      "SBERT + Position": [
+        1,
+        4,
+        7
+      ],
+      "SBERT + MMR": [
+        1,
+        4,
+        7
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        4,
+        7
+      ]
+    },
+    "1277": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        4,
+        6,
+        9
+      ],
+      "TF-IDF + Position": [
+        4,
+        6,
+        9
+      ],
+      "TF-IDF + MMR": [
+        4,
+        6,
+        9
+      ],
+      "TF-IDF + Position + MMR": [
+        4,
+        6,
+        9
+      ],
+      "TextRank": [
+        4,
+        6,
+        9
+      ],
+      "TextRank + Position": [
+        4,
+        6,
+        9
+      ],
+      "TextRank + MMR": [
+        4,
+        6,
+        9
+      ],
+      "TextRank + Position + MMR": [
+        4,
+        6,
+        9
+      ],
+      "LexRank": [
+        3,
+        5,
+        7
+      ],
+      "LexRank + Position": [
+        3,
+        5,
+        7
+      ],
+      "LexRank + MMR": [
+        3,
+        5,
+        7
+      ],
+      "LexRank + Position + MMR": [
+        3,
+        5,
+        7
+      ],
+      "BERT": [
+        4,
+        5,
+        7
+      ],
+      "BERT + Position": [
+        4,
+        5,
+        7
+      ],
+      "BERT + MMR": [
+        4,
+        5,
+        7
+      ],
+      "BERT + Position + MMR": [
+        2,
+        4,
+        5
+      ],
+      "SBERT": [
+        4,
+        5,
+        10
+      ],
+      "SBERT + Position": [
+        4,
+        5,
+        6
+      ],
+      "SBERT + MMR": [
+        4,
+        5,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        4,
+        5,
+        6
+      ]
+    },
+    "1197": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        8,
+        36,
+        37
+      ],
+      "TF-IDF + Position": [
+        8,
+        15,
+        37
+      ],
+      "TF-IDF + MMR": [
+        8,
+        34,
+        37
+      ],
+      "TF-IDF + Position + MMR": [
+        8,
+        15,
+        37
+      ],
+      "TextRank": [
+        8,
+        31,
+        37
+      ],
+      "TextRank + Position": [
+        8,
+        15,
+        37
+      ],
+      "TextRank + MMR": [
+        8,
+        31,
+        37
+      ],
+      "TextRank + Position + MMR": [
+        8,
+        15,
+        31
+      ],
+      "LexRank": [
+        8,
+        9,
+        31
+      ],
+      "LexRank + Position": [
+        8,
+        9,
+        31
+      ],
+      "LexRank + MMR": [
+        8,
+        9,
+        31
+      ],
+      "LexRank + Position + MMR": [
+        8,
+        9,
+        31
+      ],
+      "BERT": [
+        8,
+        15,
+        36
+      ],
+      "BERT + Position": [
+        8,
+        10,
+        15
+      ],
+      "BERT + MMR": [
+        8,
+        15,
+        36
+      ],
+      "BERT + Position + MMR": [
+        8,
+        10,
+        15
+      ],
+      "SBERT": [
+        8,
+        15,
+        22
+      ],
+      "SBERT + Position": [
+        8,
+        10,
+        22
+      ],
+      "SBERT + MMR": [
+        8,
+        15,
+        22
+      ],
+      "SBERT + Position + MMR": [
+        8,
+        15,
+        22
+      ]
+    },
+    "2358": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        11,
+        13
+      ],
+      "TF-IDF + Position": [
+        1,
+        11,
+        13
+      ],
+      "TF-IDF + MMR": [
+        1,
+        11,
+        13
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        11,
+        13
+      ],
+      "TextRank": [
+        1,
+        11,
+        13
+      ],
+      "TextRank + Position": [
+        1,
+        11,
+        13
+      ],
+      "TextRank + MMR": [
+        1,
+        11,
+        13
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        11,
+        13
+      ],
+      "LexRank": [
+        1,
+        11,
+        13
+      ],
+      "LexRank + Position": [
+        1,
+        11,
+        13
+      ],
+      "LexRank + MMR": [
+        1,
+        11,
+        13
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        11,
+        13
+      ],
+      "BERT": [
+        4,
+        12,
+        13
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        4
+      ],
+      "BERT + MMR": [
+        4,
+        9,
+        12
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        4
+      ],
+      "SBERT": [
+        5,
+        8,
+        12
+      ],
+      "SBERT + Position": [
+        1,
+        8,
+        12
+      ],
+      "SBERT + MMR": [
+        5,
+        8,
+        12
+      ],
+      "SBERT + Position + MMR": [
+        5,
+        8,
+        12
+      ]
+    },
+    "2281": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        10,
+        11,
+        14
+      ],
+      "TF-IDF + Position": [
+        6,
+        11,
+        14
+      ],
+      "TF-IDF + MMR": [
+        11,
+        14,
+        19
+      ],
+      "TF-IDF + Position + MMR": [
+        6,
+        11,
+        14
+      ],
+      "TextRank": [
+        11,
+        14,
+        19
+      ],
+      "TextRank + Position": [
+        10,
+        11,
+        14
+      ],
+      "TextRank + MMR": [
+        11,
+        14,
+        19
+      ],
+      "TextRank + Position + MMR": [
+        6,
+        11,
+        14
+      ],
+      "LexRank": [
+        0,
+        6,
+        11
+      ],
+      "LexRank + Position": [
+        0,
+        6,
+        11
+      ],
+      "LexRank + MMR": [
+        0,
+        6,
+        12
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        6,
+        12
+      ],
+      "BERT": [
+        10,
+        14,
+        21
+      ],
+      "BERT + Position": [
+        2,
+        3,
+        10
+      ],
+      "BERT + MMR": [
+        2,
+        10,
+        14
+      ],
+      "BERT + Position + MMR": [
+        2,
+        3,
+        14
+      ],
+      "SBERT": [
+        5,
+        12,
+        19
+      ],
+      "SBERT + Position": [
+        3,
+        5,
+        12
+      ],
+      "SBERT + MMR": [
+        12,
+        19,
+        21
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        5,
+        12
+      ]
+    },
+    "1971": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        3,
+        5,
+        8
+      ],
+      "TF-IDF + Position": [
+        3,
+        5,
+        8
+      ],
+      "TF-IDF + MMR": [
+        3,
+        5,
+        8
+      ],
+      "TF-IDF + Position + MMR": [
+        3,
+        5,
+        8
+      ],
+      "TextRank": [
+        3,
+        5,
+        8
+      ],
+      "TextRank + Position": [
+        3,
+        5,
+        8
+      ],
+      "TextRank + MMR": [
+        3,
+        5,
+        8
+      ],
+      "TextRank + Position + MMR": [
+        3,
+        5,
+        8
+      ],
+      "LexRank": [
+        3,
+        6,
+        8
+      ],
+      "LexRank + Position": [
+        3,
+        6,
+        8
+      ],
+      "LexRank + MMR": [
+        3,
+        6,
+        8
+      ],
+      "LexRank + Position + MMR": [
+        3,
+        6,
+        8
+      ],
+      "BERT": [
+        3,
+        6,
+        8
+      ],
+      "BERT + Position": [
+        3,
+        6,
+        8
+      ],
+      "BERT + MMR": [
+        3,
+        6,
+        8
+      ],
+      "BERT + Position + MMR": [
+        3,
+        6,
+        8
+      ],
+      "SBERT": [
+        0,
+        5,
+        8
+      ],
+      "SBERT + Position": [
+        0,
+        5,
+        8
+      ],
+      "SBERT + MMR": [
+        2,
+        5,
+        8
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        5,
+        8
+      ]
+    },
+    "1931": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        3,
+        7
+      ],
+      "TF-IDF + Position": [
+        0,
+        3,
+        7
+      ],
+      "TF-IDF + MMR": [
+        0,
+        3,
+        9
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        3,
+        9
+      ],
+      "TextRank": [
+        0,
+        3,
+        7
+      ],
+      "TextRank + Position": [
+        0,
+        3,
+        7
+      ],
+      "TextRank + MMR": [
+        0,
+        6,
+        10
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        3,
+        6
+      ],
+      "LexRank": [
+        3,
+        5,
+        9
+      ],
+      "LexRank + Position": [
+        3,
+        5,
+        9
+      ],
+      "LexRank + MMR": [
+        3,
+        5,
+        9
+      ],
+      "LexRank + Position + MMR": [
+        3,
+        5,
+        9
+      ],
+      "BERT": [
+        2,
+        9,
+        13
+      ],
+      "BERT + Position": [
+        2,
+        9,
+        13
+      ],
+      "BERT + MMR": [
+        2,
+        9,
+        13
+      ],
+      "BERT + Position + MMR": [
+        2,
+        9,
+        13
+      ],
+      "SBERT": [
+        3,
+        10,
+        13
+      ],
+      "SBERT + Position": [
+        3,
+        5,
+        13
+      ],
+      "SBERT + MMR": [
+        3,
+        10,
+        13
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        5,
+        13
+      ]
+    },
+    "1462": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        2,
+        4
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF + MMR": [
+        0,
+        2,
+        4
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "TextRank": [
+        0,
+        2,
+        4
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "TextRank + MMR": [
+        0,
+        2,
+        4
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        0,
+        3,
+        4
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "BERT": [
+        2,
+        3,
+        4
+      ],
+      "BERT + Position": [
+        1,
+        2,
+        4
+      ],
+      "BERT + MMR": [
+        2,
+        3,
+        4
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "SBERT": [
+        2,
+        3,
+        4
+      ],
+      "SBERT + Position": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + MMR": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        2,
+        3
+      ]
+    },
+    "1469": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        4,
+        5
+      ],
+      "TF-IDF + Position": [
+        1,
+        4,
+        5
+      ],
+      "TF-IDF + MMR": [
+        1,
+        4,
+        24
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        4,
+        5
+      ],
+      "TextRank": [
+        1,
+        4,
+        5
+      ],
+      "TextRank + Position": [
+        1,
+        4,
+        5
+      ],
+      "TextRank + MMR": [
+        1,
+        4,
+        24
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        4,
+        5
+      ],
+      "LexRank": [
+        1,
+        5,
+        25
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        5
+      ],
+      "LexRank + MMR": [
+        1,
+        5,
+        25
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        5
+      ],
+      "BERT": [
+        1,
+        6,
+        14
+      ],
+      "BERT + Position": [
+        1,
+        3,
+        5
+      ],
+      "BERT + MMR": [
+        1,
+        14,
+        15
+      ],
+      "BERT + Position + MMR": [
+        1,
+        3,
+        5
+      ],
+      "SBERT": [
+        1,
+        5,
+        6
+      ],
+      "SBERT + Position": [
+        1,
+        5,
+        6
+      ],
+      "SBERT + MMR": [
+        1,
+        5,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        5,
+        6
+      ]
+    },
+    "1841": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        2,
+        8
+      ],
+      "TF-IDF + Position": [
+        0,
+        2,
+        8
+      ],
+      "TF-IDF + MMR": [
+        0,
+        2,
+        8
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        2,
+        8
+      ],
+      "TextRank": [
+        2,
+        8,
+        11
+      ],
+      "TextRank + Position": [
+        0,
+        2,
+        8
+      ],
+      "TextRank + MMR": [
+        0,
+        2,
+        8
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        2,
+        8
+      ],
+      "LexRank": [
+        2,
+        3,
+        8
+      ],
+      "LexRank + Position": [
+        0,
+        2,
+        8
+      ],
+      "LexRank + MMR": [
+        2,
+        8,
+        14
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        2,
+        8
+      ],
+      "BERT": [
+        2,
+        7,
+        10
+      ],
+      "BERT + Position": [
+        2,
+        7,
+        10
+      ],
+      "BERT + MMR": [
+        2,
+        7,
+        10
+      ],
+      "BERT + Position + MMR": [
+        2,
+        7,
+        10
+      ],
+      "SBERT": [
+        8,
+        11,
+        14
+      ],
+      "SBERT + Position": [
+        8,
+        11,
+        14
+      ],
+      "SBERT + MMR": [
+        8,
+        11,
+        14
+      ],
+      "SBERT + Position + MMR": [
+        8,
+        11,
+        14
+      ]
+    },
+    "1855": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        8,
+        10,
+        11
+      ],
+      "TF-IDF + Position": [
+        8,
+        10,
+        11
+      ],
+      "TF-IDF + MMR": [
+        8,
+        10,
+        11
+      ],
+      "TF-IDF + Position + MMR": [
+        8,
+        10,
+        11
+      ],
+      "TextRank": [
+        8,
+        10,
+        11
+      ],
+      "TextRank + Position": [
+        8,
+        10,
+        11
+      ],
+      "TextRank + MMR": [
+        8,
+        10,
+        11
+      ],
+      "TextRank + Position + MMR": [
+        3,
+        8,
+        10
+      ],
+      "LexRank": [
+        4,
+        11,
+        16
+      ],
+      "LexRank + Position": [
+        4,
+        11,
+        16
+      ],
+      "LexRank + MMR": [
+        4,
+        11,
+        16
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        11,
+        16
+      ],
+      "BERT": [
+        7,
+        11,
+        16
+      ],
+      "BERT + Position": [
+        7,
+        11,
+        16
+      ],
+      "BERT + MMR": [
+        7,
+        11,
+        16
+      ],
+      "BERT + Position + MMR": [
+        7,
+        11,
+        16
+      ],
+      "SBERT": [
+        15,
+        16,
+        17
+      ],
+      "SBERT + Position": [
+        15,
+        16,
+        17
+      ],
+      "SBERT + MMR": [
+        15,
+        16,
+        17
+      ],
+      "SBERT + Position + MMR": [
+        15,
+        16,
+        17
+      ]
+    },
+    "717": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        2,
+        3
+      ],
+      "TF-IDF + Position": [
+        1,
+        2,
+        3
+      ],
+      "TF-IDF + MMR": [
+        1,
+        2,
+        3
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        2,
+        3
+      ],
+      "TextRank": [
+        1,
+        2,
+        3
+      ],
+      "TextRank + Position": [
+        1,
+        2,
+        3
+      ],
+      "TextRank + MMR": [
+        1,
+        2,
+        3
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        2,
+        3
+      ],
+      "LexRank": [
+        0,
+        2,
+        3
+      ],
+      "LexRank + Position": [
+        0,
+        2,
+        3
+      ],
+      "LexRank + MMR": [
+        0,
+        2,
+        3
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        2,
+        3
+      ],
+      "BERT": [
+        2,
+        3,
+        4
+      ],
+      "BERT + Position": [
+        1,
+        2,
+        3
+      ],
+      "BERT + MMR": [
+        2,
+        3,
+        4
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        3
+      ],
+      "SBERT": [
+        1,
+        2,
+        3
+      ],
+      "SBERT + Position": [
+        1,
+        2,
+        3
+      ],
+      "SBERT + MMR": [
+        1,
+        2,
+        3
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        2,
+        3
+      ]
+    },
+    "755": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        2,
+        14,
+        16
+      ],
+      "TF-IDF + Position": [
+        1,
+        2,
+        14
+      ],
+      "TF-IDF + MMR": [
+        1,
+        2,
+        14
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        2,
+        14
+      ],
+      "TextRank": [
+        1,
+        2,
+        14
+      ],
+      "TextRank + Position": [
+        1,
+        2,
+        14
+      ],
+      "TextRank + MMR": [
+        1,
+        2,
+        14
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        2,
+        14
+      ],
+      "LexRank": [
+        2,
+        5,
+        14
+      ],
+      "LexRank + Position": [
+        2,
+        5,
+        14
+      ],
+      "LexRank + MMR": [
+        5,
+        14,
+        16
+      ],
+      "LexRank + Position + MMR": [
+        2,
+        5,
+        14
+      ],
+      "BERT": [
+        9,
+        10,
+        14
+      ],
+      "BERT + Position": [
+        5,
+        9,
+        10
+      ],
+      "BERT + MMR": [
+        8,
+        9,
+        10
+      ],
+      "BERT + Position + MMR": [
+        5,
+        9,
+        10
+      ],
+      "SBERT": [
+        1,
+        5,
+        19
+      ],
+      "SBERT + Position": [
+        1,
+        5,
+        19
+      ],
+      "SBERT + MMR": [
+        5,
+        13,
+        19
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        5
+      ]
+    },
+    "1166": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "LexRank": [
+        0,
+        2,
+        6
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        6
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        6
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "BERT": [
+        1,
+        2,
+        4
+      ],
+      "BERT + Position": [
+        1,
+        2,
+        4
+      ],
+      "BERT + MMR": [
+        1,
+        2,
+        4
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        4
+      ],
+      "SBERT": [
+        0,
+        1,
+        4
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        4
+      ],
+      "SBERT + MMR": [
+        0,
+        1,
+        4
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        4
+      ]
+    },
+    "1096": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        21,
+        28,
+        32
+      ],
+      "TF-IDF + Position": [
+        21,
+        28,
+        32
+      ],
+      "TF-IDF + MMR": [
+        21,
+        28,
+        32
+      ],
+      "TF-IDF + Position + MMR": [
+        4,
+        28,
+        32
+      ],
+      "TextRank": [
+        21,
+        28,
+        32
+      ],
+      "TextRank + Position": [
+        21,
+        28,
+        32
+      ],
+      "TextRank + MMR": [
+        21,
+        28,
+        32
+      ],
+      "TextRank + Position + MMR": [
+        21,
+        28,
+        32
+      ],
+      "LexRank": [
+        21,
+        28,
+        32
+      ],
+      "LexRank + Position": [
+        4,
+        21,
+        32
+      ],
+      "LexRank + MMR": [
+        21,
+        28,
+        32
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        21,
+        32
+      ],
+      "BERT": [
+        11,
+        22,
+        24
+      ],
+      "BERT + Position": [
+        6,
+        11,
+        22
+      ],
+      "BERT + MMR": [
+        11,
+        22,
+        24
+      ],
+      "BERT + Position + MMR": [
+        6,
+        8,
+        22
+      ],
+      "SBERT": [
+        11,
+        30,
+        32
+      ],
+      "SBERT + Position": [
+        8,
+        11,
+        30
+      ],
+      "SBERT + MMR": [
+        11,
+        22,
+        30
+      ],
+      "SBERT + Position + MMR": [
+        4,
+        11,
+        30
+      ]
+    },
+    "2659": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        13
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        13
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        13
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        13
+      ],
+      "TextRank": [
+        0,
+        1,
+        13
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        13
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        13
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        13
+      ],
+      "LexRank": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + Position": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + MMR": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        3,
+        13
+      ],
+      "BERT": [
+        13,
+        17,
+        34
+      ],
+      "BERT + Position": [
+        13,
+        17,
+        34
+      ],
+      "BERT + MMR": [
+        13,
+        17,
+        34
+      ],
+      "BERT + Position + MMR": [
+        13,
+        17,
+        34
+      ],
+      "SBERT": [
+        0,
+        13,
+        17
+      ],
+      "SBERT + Position": [
+        0,
+        13,
+        17
+      ],
+      "SBERT + MMR": [
+        0,
+        13,
+        17
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        13,
+        17
+      ]
+    },
+    "1383": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        3,
+        4
+      ],
+      "TF-IDF + Position": [
+        0,
+        3,
+        4
+      ],
+      "TF-IDF + MMR": [
+        1,
+        3,
+        4
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        3,
+        4
+      ],
+      "TextRank": [
+        1,
+        3,
+        4
+      ],
+      "TextRank + Position": [
+        0,
+        3,
+        4
+      ],
+      "TextRank + MMR": [
+        1,
+        3,
+        4
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        3,
+        4
+      ],
+      "LexRank": [
+        1,
+        3,
+        4
+      ],
+      "LexRank + Position": [
+        1,
+        3,
+        4
+      ],
+      "LexRank + MMR": [
+        1,
+        3,
+        4
+      ],
+      "LexRank + Position + MMR": [
+        1,
+        3,
+        4
+      ],
+      "BERT": [
+        0,
+        3,
+        4
+      ],
+      "BERT + Position": [
+        0,
+        3,
+        4
+      ],
+      "BERT + MMR": [
+        0,
+        3,
+        4
+      ],
+      "BERT + Position + MMR": [
+        0,
+        3,
+        4
+      ],
+      "SBERT": [
+        3,
+        4,
+        5
+      ],
+      "SBERT + Position": [
+        3,
+        4,
+        5
+      ],
+      "SBERT + MMR": [
+        3,
+        4,
+        5
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        4,
+        5
+      ]
+    },
+    "1421": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        2,
+        5,
+        9
+      ],
+      "TF-IDF + Position": [
+        2,
+        5,
+        9
+      ],
+      "TF-IDF + MMR": [
+        2,
+        5,
+        9
+      ],
+      "TF-IDF + Position + MMR": [
+        2,
+        5,
+        9
+      ],
+      "TextRank": [
+        5,
+        8,
+        9
+      ],
+      "TextRank + Position": [
+        5,
+        8,
+        9
+      ],
+      "TextRank + MMR": [
+        5,
+        8,
+        9
+      ],
+      "TextRank + Position + MMR": [
+        2,
+        8,
+        9
+      ],
+      "LexRank": [
+        9,
+        14,
+        19
+      ],
+      "LexRank + Position": [
+        4,
+        5,
+        9
+      ],
+      "LexRank + MMR": [
+        9,
+        14,
+        19
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        9,
+        14
+      ],
+      "BERT": [
+        2,
+        5,
+        19
+      ],
+      "BERT + Position": [
+        2,
+        5,
+        19
+      ],
+      "BERT + MMR": [
+        5,
+        14,
+        19
+      ],
+      "BERT + Position + MMR": [
+        2,
+        5,
+        19
+      ],
+      "SBERT": [
+        10,
+        11,
+        15
+      ],
+      "SBERT + Position": [
+        5,
+        10,
+        11
+      ],
+      "SBERT + MMR": [
+        4,
+        11,
+        15
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        4,
+        11
+      ]
+    },
+    "349": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        3,
+        7
+      ],
+      "TF-IDF + Position": [
+        0,
+        3,
+        7
+      ],
+      "TF-IDF + MMR": [
+        0,
+        3,
+        8
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        3,
+        8
+      ],
+      "TextRank": [
+        0,
+        3,
+        8
+      ],
+      "TextRank + Position": [
+        0,
+        3,
+        7
+      ],
+      "TextRank + MMR": [
+        0,
+        3,
+        8
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        3,
+        8
+      ],
+      "LexRank": [
+        0,
+        3,
+        8
+      ],
+      "LexRank + Position": [
+        0,
+        3,
+        8
+      ],
+      "LexRank + MMR": [
+        3,
+        7,
+        8
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        3,
+        8
+      ],
+      "BERT": [
+        3,
+        6,
+        8
+      ],
+      "BERT + Position": [
+        0,
+        3,
+        8
+      ],
+      "BERT + MMR": [
+        3,
+        6,
+        8
+      ],
+      "BERT + Position + MMR": [
+        0,
+        3,
+        8
+      ],
+      "SBERT": [
+        6,
+        7,
+        8
+      ],
+      "SBERT + Position": [
+        6,
+        7,
+        8
+      ],
+      "SBERT + MMR": [
+        6,
+        7,
+        8
+      ],
+      "SBERT + Position + MMR": [
+        6,
+        7,
+        8
+      ]
+    },
+    "352": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        15,
+        16,
+        21
+      ],
+      "TF-IDF + Position": [
+        0,
+        15,
+        16
+      ],
+      "TF-IDF + MMR": [
+        15,
+        16,
+        21
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        15,
+        16
+      ],
+      "TextRank": [
+        15,
+        19,
+        21
+      ],
+      "TextRank + Position": [
+        0,
+        15,
+        19
+      ],
+      "TextRank + MMR": [
+        15,
+        19,
+        21
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        15,
+        19
+      ],
+      "LexRank": [
+        15,
+        19,
+        25
+      ],
+      "LexRank + Position": [
+        15,
+        19,
+        25
+      ],
+      "LexRank + MMR": [
+        15,
+        19,
+        25
+      ],
+      "LexRank + Position + MMR": [
+        15,
+        19,
+        25
+      ],
+      "BERT": [
+        6,
+        9,
+        23
+      ],
+      "BERT + Position": [
+        1,
+        6,
+        9
+      ],
+      "BERT + MMR": [
+        6,
+        7,
+        9
+      ],
+      "BERT + Position + MMR": [
+        1,
+        6,
+        7
+      ],
+      "SBERT": [
+        3,
+        15,
+        23
+      ],
+      "SBERT + Position": [
+        3,
+        15,
+        23
+      ],
+      "SBERT + MMR": [
+        3,
+        11,
+        23
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        11,
+        23
+      ]
+    },
+    "1997": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        3
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        3
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TextRank": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        3
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        3
+      ],
+      "LexRank": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT": [
+        0,
+        2,
+        3
+      ],
+      "BERT + Position": [
+        0,
+        2,
+        3
+      ],
+      "BERT + MMR": [
+        0,
+        2,
+        3
+      ],
+      "BERT + Position + MMR": [
+        0,
+        2,
+        3
+      ],
+      "SBERT": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + Position": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + MMR": [
+        0,
+        2,
+        3
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        2,
+        3
+      ]
+    },
+    "2043": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        27,
+        42,
+        44
+      ],
+      "TF-IDF + Position": [
+        2,
+        27,
+        42
+      ],
+      "TF-IDF + MMR": [
+        12,
+        42,
+        74
+      ],
+      "TF-IDF + Position + MMR": [
+        1,
+        2,
+        42
+      ],
+      "TextRank": [
+        27,
+        42,
+        44
+      ],
+      "TextRank + Position": [
+        27,
+        42,
+        44
+      ],
+      "TextRank + MMR": [
+        27,
+        42,
+        74
+      ],
+      "TextRank + Position + MMR": [
+        1,
+        27,
+        42
+      ],
+      "LexRank": [
+        2,
+        42,
+        44
+      ],
+      "LexRank + Position": [
+        2,
+        42,
+        44
+      ],
+      "LexRank + MMR": [
+        2,
+        42,
+        61
+      ],
+      "LexRank + Position + MMR": [
+        2,
+        42,
+        61
+      ],
+      "BERT": [
+        2,
+        27,
+        42
+      ],
+      "BERT + Position": [
+        2,
+        27,
+        42
+      ],
+      "BERT + MMR": [
+        2,
+        27,
+        42
+      ],
+      "BERT + Position + MMR": [
+        2,
+        19,
+        27
+      ],
+      "SBERT": [
+        27,
+        42,
+        61
+      ],
+      "SBERT + Position": [
+        2,
+        22,
+        27
+      ],
+      "SBERT + MMR": [
+        36,
+        42,
+        61
+      ],
+      "SBERT + Position + MMR": [
+        2,
+        22,
+        27
+      ]
+    },
+    "575": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        2,
+        5
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF + MMR": [
+        0,
+        2,
+        5
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "TextRank": [
+        0,
+        2,
+        5
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "TextRank + MMR": [
+        0,
+        2,
+        5
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank": [
+        0,
+        2,
+        5
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT": [
+        3,
+        4,
+        5
+      ],
+      "BERT + Position": [
+        3,
+        4,
+        5
+      ],
+      "BERT + MMR": [
+        3,
+        4,
+        5
+      ],
+      "BERT + Position + MMR": [
+        3,
+        4,
+        5
+      ],
+      "SBERT": [
+        1,
+        3,
+        4
+      ],
+      "SBERT + Position": [
+        1,
+        3,
+        4
+      ],
+      "SBERT + MMR": [
+        1,
+        4,
+        5
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        3,
+        4
+      ]
+    },
+    "576": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        20,
+        51,
+        77
+      ],
+      "TF-IDF + Position": [
+        20,
+        51,
+        77
+      ],
+      "TF-IDF + MMR": [
+        47,
+        51,
+        77
+      ],
+      "TF-IDF + Position + MMR": [
+        20,
+        51,
+        77
+      ],
+      "TextRank": [
+        51,
+        77,
+        81
+      ],
+      "TextRank + Position": [
+        20,
+        51,
+        77
+      ],
+      "TextRank + MMR": [
+        47,
+        51,
+        77
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        51,
+        77
+      ],
+      "LexRank": [
+        20,
+        51,
+        77
+      ],
+      "LexRank + Position": [
+        0,
+        20,
+        51
+      ],
+      "LexRank + MMR": [
+        20,
+        51,
+        67
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        20,
+        51
+      ],
+      "BERT": [
+        43,
+        44,
+        74
+      ],
+      "BERT + Position": [
+        3,
+        43,
+        44
+      ],
+      "BERT + MMR": [
+        43,
+        44,
+        74
+      ],
+      "BERT + Position + MMR": [
+        3,
+        43,
+        44
+      ],
+      "SBERT": [
+        1,
+        12,
+        17
+      ],
+      "SBERT + Position": [
+        1,
+        12,
+        17
+      ],
+      "SBERT + MMR": [
+        12,
+        17,
+        104
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        12,
+        17
+      ]
+    },
+    "1025": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        1,
+        2,
+        4
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF + MMR": [
+        1,
+        2,
+        4
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "TextRank": [
+        1,
+        2,
+        4
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "TextRank + MMR": [
+        1,
+        2,
+        4
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "LexRank": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        2
+      ],
+      "LexRank + MMR": [
+        1,
+        2,
+        4
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        2
+      ],
+      "BERT": [
+        1,
+        4,
+        6
+      ],
+      "BERT + Position": [
+        1,
+        4,
+        6
+      ],
+      "BERT + MMR": [
+        1,
+        4,
+        6
+      ],
+      "BERT + Position + MMR": [
+        1,
+        4,
+        6
+      ],
+      "SBERT": [
+        1,
+        2,
+        4
+      ],
+      "SBERT + Position": [
+        1,
+        2,
+        4
+      ],
+      "SBERT + MMR": [
+        1,
+        2,
+        4
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        2,
+        4
+      ]
+    },
+    "1013": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        4,
+        7,
+        11
+      ],
+      "TF-IDF + Position": [
+        4,
+        7,
+        11
+      ],
+      "TF-IDF + MMR": [
+        4,
+        7,
+        11
+      ],
+      "TF-IDF + Position + MMR": [
+        4,
+        7,
+        11
+      ],
+      "TextRank": [
+        4,
+        7,
+        11
+      ],
+      "TextRank + Position": [
+        4,
+        7,
+        11
+      ],
+      "TextRank + MMR": [
+        4,
+        7,
+        11
+      ],
+      "TextRank + Position + MMR": [
+        4,
+        7,
+        11
+      ],
+      "LexRank": [
+        4,
+        7,
+        11
+      ],
+      "LexRank + Position": [
+        4,
+        7,
+        11
+      ],
+      "LexRank + MMR": [
+        4,
+        7,
+        11
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        7,
+        11
+      ],
+      "BERT": [
+        5,
+        7,
+        9
+      ],
+      "BERT + Position": [
+        5,
+        7,
+        9
+      ],
+      "BERT + MMR": [
+        5,
+        7,
+        9
+      ],
+      "BERT + Position + MMR": [
+        5,
+        7,
+        9
+      ],
+      "SBERT": [
+        4,
+        5,
+        11
+      ],
+      "SBERT + Position": [
+        4,
+        5,
+        11
+      ],
+      "SBERT + MMR": [
+        4,
+        5,
+        11
+      ],
+      "SBERT + Position + MMR": [
+        4,
+        5,
+        11
+      ]
+    },
+    "62": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        9,
+        13
+      ],
+      "TF-IDF + Position": [
+        0,
+        2,
+        3
+      ],
+      "TF-IDF + MMR": [
+        0,
+        3,
+        13
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        2,
+        3
+      ],
+      "TextRank": [
+        0,
+        3,
+        9
+      ],
+      "TextRank + Position": [
+        0,
+        2,
+        3
+      ],
+      "TextRank + MMR": [
+        0,
+        3,
+        9
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        2,
+        3
+      ],
+      "LexRank": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + Position": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + MMR": [
+        0,
+        3,
+        13
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        3,
+        13
+      ],
+      "BERT": [
+        3,
+        4,
+        11
+      ],
+      "BERT + Position": [
+        0,
+        3,
+        4
+      ],
+      "BERT + MMR": [
+        3,
+        4,
+        11
+      ],
+      "BERT + Position + MMR": [
+        0,
+        3,
+        4
+      ],
+      "SBERT": [
+        0,
+        2,
+        4
+      ],
+      "SBERT + Position": [
+        0,
+        2,
+        4
+      ],
+      "SBERT + MMR": [
+        0,
+        2,
+        10
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        2,
+        4
+      ]
+    },
+    "214": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        2,
+        6,
+        24
+      ],
+      "TF-IDF + Position": [
+        2,
+        6,
+        24
+      ],
+      "TF-IDF + MMR": [
+        2,
+        6,
+        24
+      ],
+      "TF-IDF + Position + MMR": [
+        2,
+        6,
+        24
+      ],
+      "TextRank": [
+        2,
+        6,
+        24
+      ],
+      "TextRank + Position": [
+        2,
+        6,
+        24
+      ],
+      "TextRank + MMR": [
+        2,
+        8,
+        24
+      ],
+      "TextRank + Position + MMR": [
+        2,
+        6,
+        24
+      ],
+      "LexRank": [
+        2,
+        6,
+        24
+      ],
+      "LexRank + Position": [
+        2,
+        6,
+        24
+      ],
+      "LexRank + MMR": [
+        2,
+        6,
+        24
+      ],
+      "LexRank + Position + MMR": [
+        2,
+        6,
+        24
+      ],
+      "BERT": [
+        6,
+        21,
+        24
+      ],
+      "BERT + Position": [
+        0,
+        2,
+        6
+      ],
+      "BERT + MMR": [
+        6,
+        21,
+        24
+      ],
+      "BERT + Position + MMR": [
+        0,
+        2,
+        6
+      ],
+      "SBERT": [
+        5,
+        6,
+        24
+      ],
+      "SBERT + Position": [
+        5,
+        6,
+        24
+      ],
+      "SBERT + MMR": [
+        5,
+        6,
+        13
+      ],
+      "SBERT + Position + MMR": [
+        5,
+        6,
+        13
+      ]
+    },
+    "886": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + Position": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + MMR": [
+        0,
+        1,
+        6
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "LexRank": [
+        0,
+        1,
+        6
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        6
+      ],
+      "LexRank + MMR": [
+        0,
+        1,
+        6
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "BERT": [
+        0,
+        4,
+        6
+      ],
+      "BERT + Position": [
+        0,
+        4,
+        6
+      ],
+      "BERT + MMR": [
+        0,
+        4,
+        6
+      ],
+      "BERT + Position + MMR": [
+        0,
+        4,
+        6
+      ],
+      "SBERT": [
+        1,
+        4,
+        6
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        4
+      ],
+      "SBERT + MMR": [
+        1,
+        4,
+        6
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        4
+      ]
+    },
+    "898": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        4,
+        10
+      ],
+      "TF-IDF + Position": [
+        0,
+        4,
+        10
+      ],
+      "TF-IDF + MMR": [
+        0,
+        4,
+        10
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        4,
+        10
+      ],
+      "TextRank": [
+        0,
+        4,
+        10
+      ],
+      "TextRank + Position": [
+        0,
+        4,
+        10
+      ],
+      "TextRank + MMR": [
+        0,
+        4,
+        10
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        4,
+        10
+      ],
+      "LexRank": [
+        4,
+        10,
+        23
+      ],
+      "LexRank + Position": [
+        1,
+        4,
+        10
+      ],
+      "LexRank + MMR": [
+        4,
+        8,
+        10
+      ],
+      "LexRank + Position + MMR": [
+        4,
+        8,
+        10
+      ],
+      "BERT": [
+        2,
+        6,
+        24
+      ],
+      "BERT + Position": [
+        2,
+        4,
+        6
+      ],
+      "BERT + MMR": [
+        2,
+        6,
+        24
+      ],
+      "BERT + Position + MMR": [
+        1,
+        2,
+        6
+      ],
+      "SBERT": [
+        2,
+        10,
+        13
+      ],
+      "SBERT + Position": [
+        2,
+        4,
+        10
+      ],
+      "SBERT + MMR": [
+        4,
+        10,
+        13
+      ],
+      "SBERT + Position + MMR": [
+        2,
+        6,
+        10
+      ]
+    },
+    "803": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        3,
+        9,
+        12
+      ],
+      "TF-IDF + Position": [
+        3,
+        9,
+        12
+      ],
+      "TF-IDF + MMR": [
+        3,
+        9,
+        12
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        3,
+        12
+      ],
+      "TextRank": [
+        3,
+        12,
+        20
+      ],
+      "TextRank + Position": [
+        3,
+        9,
+        12
+      ],
+      "TextRank + MMR": [
+        3,
+        12,
+        15
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        3,
+        12
+      ],
+      "LexRank": [
+        3,
+        12,
+        20
+      ],
+      "LexRank + Position": [
+        3,
+        12,
+        20
+      ],
+      "LexRank + MMR": [
+        3,
+        9,
+        20
+      ],
+      "LexRank + Position + MMR": [
+        3,
+        9,
+        20
+      ],
+      "BERT": [
+        9,
+        18,
+        23
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        9
+      ],
+      "BERT + MMR": [
+        9,
+        18,
+        23
+      ],
+      "BERT + Position + MMR": [
+        1,
+        9,
+        18
+      ],
+      "SBERT": [
+        1,
+        9,
+        14
+      ],
+      "SBERT + Position": [
+        0,
+        1,
+        9
+      ],
+      "SBERT + MMR": [
+        1,
+        9,
+        14
+      ],
+      "SBERT + Position + MMR": [
+        0,
+        1,
+        14
+      ]
+    },
+    "1620": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        6,
+        15,
+        16
+      ],
+      "TF-IDF + Position": [
+        0,
+        6,
+        15
+      ],
+      "TF-IDF + MMR": [
+        6,
+        15,
+        16
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        6,
+        15
+      ],
+      "TextRank": [
+        6,
+        15,
+        16
+      ],
+      "TextRank + Position": [
+        0,
+        6,
+        15
+      ],
+      "TextRank + MMR": [
+        6,
+        15,
+        16
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        6,
+        16
+      ],
+      "LexRank": [
+        0,
+        1,
+        15
+      ],
+      "LexRank + Position": [
+        0,
+        1,
+        15
+      ],
+      "LexRank + MMR": [
+        0,
+        8,
+        15
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        15
+      ],
+      "BERT": [
+        0,
+        6,
+        16
+      ],
+      "BERT + Position": [
+        0,
+        1,
+        6
+      ],
+      "BERT + MMR": [
+        0,
+        6,
+        16
+      ],
+      "BERT + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "SBERT": [
+        1,
+        9,
+        16
+      ],
+      "SBERT + Position": [
+        1,
+        6,
+        9
+      ],
+      "SBERT + MMR": [
+        1,
+        9,
+        16
+      ],
+      "SBERT + Position + MMR": [
+        1,
+        2,
+        9
+      ]
+    },
+    "2626": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        10,
+        16,
+        23
+      ],
+      "TF-IDF + Position": [
+        10,
+        16,
+        23
+      ],
+      "TF-IDF + MMR": [
+        10,
+        16,
+        23
+      ],
+      "TF-IDF + Position + MMR": [
+        10,
+        16,
+        23
+      ],
+      "TextRank": [
+        10,
+        16,
+        23
+      ],
+      "TextRank + Position": [
+        10,
+        16,
+        23
+      ],
+      "TextRank + MMR": [
+        10,
+        16,
+        23
+      ],
+      "TextRank + Position + MMR": [
+        10,
+        16,
+        23
+      ],
+      "LexRank": [
+        10,
+        16,
+        23
+      ],
+      "LexRank + Position": [
+        10,
+        16,
+        23
+      ],
+      "LexRank + MMR": [
+        10,
+        21,
+        23
+      ],
+      "LexRank + Position + MMR": [
+        10,
+        16,
+        23
+      ],
+      "BERT": [
+        3,
+        15,
+        31
+      ],
+      "BERT + Position": [
+        3,
+        6,
+        15
+      ],
+      "BERT + MMR": [
+        3,
+        15,
+        31
+      ],
+      "BERT + Position + MMR": [
+        3,
+        6,
+        15
+      ],
+      "SBERT": [
+        6,
+        7,
+        26
+      ],
+      "SBERT + Position": [
+        3,
+        6,
+        7
+      ],
+      "SBERT + MMR": [
+        6,
+        7,
+        26
+      ],
+      "SBERT + Position + MMR": [
+        3,
+        6,
+        7
+      ]
+    },
+    "2694": {
+      "Lead-3": [
+        0,
+        1,
+        2
+      ],
+      "TF-IDF": [
+        0,
+        31,
+        59
+      ],
+      "TF-IDF + Position": [
+        0,
+        6,
+        31
+      ],
+      "TF-IDF + MMR": [
+        0,
+        31,
+        85
+      ],
+      "TF-IDF + Position + MMR": [
+        0,
+        6,
+        31
+      ],
+      "TextRank": [
+        0,
+        31,
+        85
+      ],
+      "TextRank + Position": [
+        0,
+        6,
+        31
+      ],
+      "TextRank + MMR": [
+        0,
+        31,
+        85
+      ],
+      "TextRank + Position + MMR": [
+        0,
+        6,
+        31
+      ],
+      "LexRank": [
+        0,
+        6,
+        31
+      ],
+      "LexRank + Position": [
+        0,
+        6,
+        11
+      ],
+      "LexRank + MMR": [
+        0,
+        31,
+        91
+      ],
+      "LexRank + Position + MMR": [
+        0,
+        1,
+        6
+      ],
+      "BERT": [
+        22,
+        31,
+        44
+      ],
+      "BERT + Position": [
+        12,
+        22,
+        31
+      ],
+      "BERT + MMR": [
+        22,
+        31,
+        32
+      ],
+      "BERT + Position + MMR": [
+        12,
+        22,
+        32
+      ],
+      "SBERT": [
+        29,
+        49,
+        67
+      ],
+      "SBERT + Position": [
+        5,
+        13,
+        29
+      ],
+      "SBERT + MMR": [
+        29,
+        49,
+        71
+      ],
+      "SBERT + Position + MMR": [
+        5,
+        29,
+        49
+      ]
+    }
+  },
+  "full_corpus_accounting": {
+    "raw_corpus_total_articles": 2750,
+    "excluded_during_cleaning": 350,
+    "total_articles_read": 2400,
+    "evaluated_articles": 2400,
+    "non_trivial_articles_n_ge_4": 2200,
+    "trivial_articles_n_eq_3": 200,
+    "skipped_articles_count": 0,
+    "skipped_articles": [],
+    "total_sentences_evaluated": 55434,
+    "summary_length_k": 3
+  }
+}

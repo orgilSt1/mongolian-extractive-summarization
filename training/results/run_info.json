@@ -1,0 +1,22 @@
+{
+  "params_mode": "tuned",
+  "use_neural": true,
+  "started": "2026-11-29T00:12:06",
+  "library_versions": {
+    "python": "3.11.0",
+    "numpy": "2.3.3",
+    "torch": "2.7.1+cu118",
+    "transformers": "4.57.3",
+    "sentence_transformers": "5.7.0",
+    "tokenizers": "0.22.1",
+    "sentencepiece": "0.2.1"
+  },
+  "platform": "win32",
+  "argv": [
+    "scripts/run_all_experiments.py",
+    "--params",
+    "tuned",
+    "--run-dir",
+    "runs\\20261129_001203"
+  ]
+}

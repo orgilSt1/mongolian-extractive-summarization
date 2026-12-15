@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# BERT/SBERT embeddings (~490 MB), rebuilt automatically
+cache/
+# Rebuilt by scripts/prepare_data.py
+data/processed/
+# Every local run; the published copy lives in results/
+runs/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ikon.mn article text is copyrighted by the site: not published in this repository
+data/raw/
+data/references/
+results/qualitative_examples.json

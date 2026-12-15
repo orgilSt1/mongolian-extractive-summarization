@@ -1,0 +1,1888 @@
+{
+  "evaluation_metadata": {
+    "reference_metadata": {
+      "reference_type": "AI-generated extractive pseudo-reference (silver-standard, NOT human gold-standard)",
+      "generator_model": "GPT-6 (ChatGPT interactive)",
+      "generation_timestamp": "2026-11-05T21:33:53.320096+00:00",
+      "prompt_version": "manual_extract_3sent_v1",
+      "total_evaluation_articles": 45,
+      "valid_verified_count": 45,
+      "invalid_count": 0,
+      "index_base": 0,
+      "selection_method": "model-assisted semantic editorial selection; not algorithmically generated and not human-annotated"
+    },
+    "verified_valid_articles_count": 45,
+    "tokenization_primary": "Raw Cyrillic word tokenization ([А-ЯЁӨҮа-яёөүA-Za-z0-9]+, lowercase)",
+    "tokenization_secondary": "Morphologically normalized Mongolian stems (safe suffix stripping)",
+    "summary_length_k": 3
+  },
+  "aggregated_rouge_by_method": {
+    "Lead-3": {
+      "rouge1_precision": 0.5183,
+      "rouge1_recall": 0.4969,
+      "rouge1_f1": {
+        "mean": 0.4961,
+        "sd": 0.269,
+        "median": 0.507,
+        "min": 0.0588,
+        "max": 1.0,
+        "ci95_low": 0.4181,
+        "ci95_high": 0.5717
+      },
+      "rouge2_precision": 0.4662,
+      "rouge2_recall": 0.4496,
+      "rouge2_f1": {
+        "mean": 0.4486,
+        "sd": 0.2898,
+        "median": 0.4138,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.365,
+        "ci95_high": 0.5301
+      },
+      "rougeL_precision": 0.4975,
+      "rougeL_recall": 0.4773,
+      "rougeL_f1": {
+        "mean": 0.4768,
+        "sd": 0.2762,
+        "median": 0.4606,
+        "min": 0.05,
+        "max": 1.0,
+        "ci95_low": 0.3948,
+        "ci95_high": 0.5545
+      },
+      "normalized_morph_rouge1_f1": 0.5027,
+      "normalized_morph_rouge2_f1": 0.4515,
+      "normalized_morph_rougeL_f1": 0.4809
+    },
+    "TF-IDF": {
+      "rouge1_precision": 0.4433,
+      "rouge1_recall": 0.4209,
+      "rouge1_f1": {
+        "mean": 0.423,
+        "sd": 0.2183,
+        "median": 0.4225,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3598,
+        "ci95_high": 0.4888
+      },
+      "rouge2_precision": 0.3747,
+      "rouge2_recall": 0.3484,
+      "rouge2_f1": {
+        "mean": 0.354,
+        "sd": 0.2436,
+        "median": 0.38,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.283,
+        "ci95_high": 0.4252
+      },
+      "rougeL_precision": 0.4109,
+      "rougeL_recall": 0.3865,
+      "rougeL_f1": {
+        "mean": 0.3905,
+        "sd": 0.2331,
+        "median": 0.3836,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3223,
+        "ci95_high": 0.4587
+      },
+      "normalized_morph_rouge1_f1": 0.4343,
+      "normalized_morph_rouge2_f1": 0.3559,
+      "normalized_morph_rougeL_f1": 0.3988
+    },
+    "TF-IDF + Position": {
+      "rouge1_precision": 0.4448,
+      "rouge1_recall": 0.4294,
+      "rouge1_f1": {
+        "mean": 0.4288,
+        "sd": 0.2276,
+        "median": 0.42,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.3618,
+        "ci95_high": 0.4954
+      },
+      "rouge2_precision": 0.3756,
+      "rouge2_recall": 0.3588,
+      "rouge2_f1": {
+        "mean": 0.3605,
+        "sd": 0.2525,
+        "median": 0.3488,
+        "min": 0.0,
+        "max": 0.8817,
+        "ci95_low": 0.287,
+        "ci95_high": 0.4345
+      },
+      "rougeL_precision": 0.4163,
+      "rougeL_recall": 0.3995,
+      "rougeL_f1": {
+        "mean": 0.4004,
+        "sd": 0.2421,
+        "median": 0.3789,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.3305,
+        "ci95_high": 0.4712
+      },
+      "normalized_morph_rouge1_f1": 0.4406,
+      "normalized_morph_rouge2_f1": 0.3607,
+      "normalized_morph_rougeL_f1": 0.4086
+    },
+    "TF-IDF + MMR": {
+      "rouge1_precision": 0.4717,
+      "rouge1_recall": 0.4562,
+      "rouge1_f1": {
+        "mean": 0.4548,
+        "sd": 0.2186,
+        "median": 0.46,
+        "min": 0.0714,
+        "max": 1.0,
+        "ci95_low": 0.3926,
+        "ci95_high": 0.5137
+      },
+      "rouge2_precision": 0.3989,
+      "rouge2_recall": 0.3813,
+      "rouge2_f1": {
+        "mean": 0.3826,
+        "sd": 0.2393,
+        "median": 0.3857,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3163,
+        "ci95_high": 0.4498
+      },
+      "rougeL_precision": 0.4384,
+      "rougeL_recall": 0.4212,
+      "rougeL_f1": {
+        "mean": 0.4215,
+        "sd": 0.2309,
+        "median": 0.4085,
+        "min": 0.0612,
+        "max": 1.0,
+        "ci95_low": 0.3564,
+        "ci95_high": 0.4859
+      },
+      "normalized_morph_rouge1_f1": 0.4668,
+      "normalized_morph_rouge2_f1": 0.3841,
+      "normalized_morph_rougeL_f1": 0.4284
+    },
+    "TF-IDF + Position + MMR": {
+      "rouge1_precision": 0.4544,
+      "rouge1_recall": 0.4455,
+      "rouge1_f1": {
+        "mean": 0.4435,
+        "sd": 0.2398,
+        "median": 0.427,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.37,
+        "ci95_high": 0.5106
+      },
+      "rouge2_precision": 0.3803,
+      "rouge2_recall": 0.3701,
+      "rouge2_f1": {
+        "mean": 0.3703,
+        "sd": 0.2583,
+        "median": 0.3488,
+        "min": 0.0,
+        "max": 0.8817,
+        "ci95_low": 0.2907,
+        "ci95_high": 0.4428
+      },
+      "rougeL_precision": 0.4199,
+      "rougeL_recall": 0.4099,
+      "rougeL_f1": {
+        "mean": 0.4093,
+        "sd": 0.2502,
+        "median": 0.3908,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.3333,
+        "ci95_high": 0.4797
+      },
+      "normalized_morph_rouge1_f1": 0.4575,
+      "normalized_morph_rouge2_f1": 0.3714,
+      "normalized_morph_rougeL_f1": 0.4176
+    },
+    "TextRank": {
+      "rouge1_precision": 0.4675,
+      "rouge1_recall": 0.4578,
+      "rouge1_f1": {
+        "mean": 0.4549,
+        "sd": 0.2348,
+        "median": 0.46,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3885,
+        "ci95_high": 0.5208
+      },
+      "rouge2_precision": 0.3912,
+      "rouge2_recall": 0.3792,
+      "rouge2_f1": {
+        "mean": 0.3791,
+        "sd": 0.2565,
+        "median": 0.4,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3052,
+        "ci95_high": 0.4504
+      },
+      "rougeL_precision": 0.4317,
+      "rougeL_recall": 0.4203,
+      "rougeL_f1": {
+        "mean": 0.4191,
+        "sd": 0.2458,
+        "median": 0.4198,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.35,
+        "ci95_high": 0.4878
+      },
+      "normalized_morph_rouge1_f1": 0.465,
+      "normalized_morph_rouge2_f1": 0.3803,
+      "normalized_morph_rougeL_f1": 0.4268
+    },
+    "TextRank + Position": {
+      "rouge1_precision": 0.4536,
+      "rouge1_recall": 0.4487,
+      "rouge1_f1": {
+        "mean": 0.4448,
+        "sd": 0.236,
+        "median": 0.4225,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.3761,
+        "ci95_high": 0.5103
+      },
+      "rouge2_precision": 0.3838,
+      "rouge2_recall": 0.376,
+      "rouge2_f1": {
+        "mean": 0.3751,
+        "sd": 0.2576,
+        "median": 0.3509,
+        "min": 0.0,
+        "max": 0.8817,
+        "ci95_low": 0.3012,
+        "ci95_high": 0.449
+      },
+      "rougeL_precision": 0.4251,
+      "rougeL_recall": 0.4184,
+      "rougeL_f1": {
+        "mean": 0.4162,
+        "sd": 0.2473,
+        "median": 0.3908,
+        "min": 0.0,
+        "max": 0.9053,
+        "ci95_low": 0.3458,
+        "ci95_high": 0.4865
+      },
+      "normalized_morph_rouge1_f1": 0.4555,
+      "normalized_morph_rouge2_f1": 0.3752,
+      "normalized_morph_rougeL_f1": 0.4237
+    },
+    "TextRank + MMR": {
+      "rouge1_precision": 0.4692,
+      "rouge1_recall": 0.4653,
+      "rouge1_f1": {
+        "mean": 0.4602,
+        "sd": 0.2312,
+        "median": 0.4384,
+        "min": 0.0714,
+        "max": 1.0,
+        "ci95_low": 0.3926,
+        "ci95_high": 0.5273
+      },
+      "rouge2_precision": 0.3916,
+      "rouge2_recall": 0.3875,
+      "rouge2_f1": {
+        "mean": 0.384,
+        "sd": 0.2582,
+        "median": 0.3857,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3083,
+        "ci95_high": 0.459
+      },
+      "rougeL_precision": 0.4346,
+      "rougeL_recall": 0.4299,
+      "rougeL_f1": {
+        "mean": 0.4259,
+        "sd": 0.244,
+        "median": 0.4085,
+        "min": 0.0612,
+        "max": 1.0,
+        "ci95_low": 0.3554,
+        "ci95_high": 0.4969
+      },
+      "normalized_morph_rouge1_f1": 0.4709,
+      "normalized_morph_rouge2_f1": 0.3862,
+      "normalized_morph_rougeL_f1": 0.4328
+    },
+    "TextRank + Position + MMR": {
+      "rouge1_precision": 0.4589,
+      "rouge1_recall": 0.4587,
+      "rouge1_f1": {
+        "mean": 0.4532,
+        "sd": 0.2309,
+        "median": 0.4253,
+        "min": 0.102,
+        "max": 0.9053,
+        "ci95_low": 0.3859,
+        "ci95_high": 0.519
+      },
+      "rouge2_precision": 0.3812,
+      "rouge2_recall": 0.3798,
+      "rouge2_f1": {
+        "mean": 0.3764,
+        "sd": 0.2577,
+        "median": 0.3509,
+        "min": 0.0,
+        "max": 0.8817,
+        "ci95_low": 0.304,
+        "ci95_high": 0.45
+      },
+      "rougeL_precision": 0.4251,
+      "rougeL_recall": 0.4233,
+      "rougeL_f1": {
+        "mean": 0.4193,
+        "sd": 0.2435,
+        "median": 0.4056,
+        "min": 0.0612,
+        "max": 0.9053,
+        "ci95_low": 0.3499,
+        "ci95_high": 0.4883
+      },
+      "normalized_morph_rouge1_f1": 0.4647,
+      "normalized_morph_rouge2_f1": 0.3768,
+      "normalized_morph_rougeL_f1": 0.4272
+    },
+    "LexRank": {
+      "rouge1_precision": 0.4797,
+      "rouge1_recall": 0.4821,
+      "rouge1_f1": {
+        "mean": 0.4753,
+        "sd": 0.2622,
+        "median": 0.439,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3966,
+        "ci95_high": 0.5505
+      },
+      "rouge2_precision": 0.4119,
+      "rouge2_recall": 0.4124,
+      "rouge2_f1": {
+        "mean": 0.4078,
+        "sd": 0.2917,
+        "median": 0.4,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3183,
+        "ci95_high": 0.4924
+      },
+      "rougeL_precision": 0.4453,
+      "rougeL_recall": 0.4457,
+      "rougeL_f1": {
+        "mean": 0.4408,
+        "sd": 0.2771,
+        "median": 0.427,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3569,
+        "ci95_high": 0.5213
+      },
+      "normalized_morph_rouge1_f1": 0.484,
+      "normalized_morph_rouge2_f1": 0.4072,
+      "normalized_morph_rougeL_f1": 0.4462
+    },
+    "LexRank + Position": {
+      "rouge1_precision": 0.4852,
+      "rouge1_recall": 0.4929,
+      "rouge1_f1": {
+        "mean": 0.4832,
+        "sd": 0.2542,
+        "median": 0.4688,
+        "min": 0.0825,
+        "max": 1.0,
+        "ci95_low": 0.4078,
+        "ci95_high": 0.5563
+      },
+      "rouge2_precision": 0.4154,
+      "rouge2_recall": 0.4196,
+      "rouge2_f1": {
+        "mean": 0.4131,
+        "sd": 0.2849,
+        "median": 0.439,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3265,
+        "ci95_high": 0.4972
+      },
+      "rougeL_precision": 0.4523,
+      "rougeL_recall": 0.4568,
+      "rougeL_f1": {
+        "mean": 0.4497,
+        "sd": 0.2664,
+        "median": 0.448,
+        "min": 0.0619,
+        "max": 1.0,
+        "ci95_low": 0.3689,
+        "ci95_high": 0.5281
+      },
+      "normalized_morph_rouge1_f1": 0.4936,
+      "normalized_morph_rouge2_f1": 0.4141,
+      "normalized_morph_rougeL_f1": 0.4545
+    },
+    "LexRank + MMR": {
+      "rouge1_precision": 0.4366,
+      "rouge1_recall": 0.4411,
+      "rouge1_f1": {
+        "mean": 0.431,
+        "sd": 0.2515,
+        "median": 0.42,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3581,
+        "ci95_high": 0.5039
+      },
+      "rouge2_precision": 0.3658,
+      "rouge2_recall": 0.3692,
+      "rouge2_f1": {
+        "mean": 0.3617,
+        "sd": 0.2758,
+        "median": 0.3673,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.2805,
+        "ci95_high": 0.4434
+      },
+      "rougeL_precision": 0.4024,
+      "rougeL_recall": 0.405,
+      "rougeL_f1": {
+        "mean": 0.3971,
+        "sd": 0.2635,
+        "median": 0.4,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3166,
+        "ci95_high": 0.4728
+      },
+      "normalized_morph_rouge1_f1": 0.4411,
+      "normalized_morph_rouge2_f1": 0.3637,
+      "normalized_morph_rougeL_f1": 0.4025
+    },
+    "LexRank + Position + MMR": {
+      "rouge1_precision": 0.4734,
+      "rouge1_recall": 0.4697,
+      "rouge1_f1": {
+        "mean": 0.4634,
+        "sd": 0.2591,
+        "median": 0.4651,
+        "min": 0.0632,
+        "max": 1.0,
+        "ci95_low": 0.3836,
+        "ci95_high": 0.5372
+      },
+      "rouge2_precision": 0.4024,
+      "rouge2_recall": 0.3969,
+      "rouge2_f1": {
+        "mean": 0.3934,
+        "sd": 0.2878,
+        "median": 0.4074,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.3046,
+        "ci95_high": 0.477
+      },
+      "rougeL_precision": 0.4425,
+      "rougeL_recall": 0.4363,
+      "rougeL_f1": {
+        "mean": 0.4324,
+        "sd": 0.2716,
+        "median": 0.439,
+        "min": 0.0421,
+        "max": 1.0,
+        "ci95_low": 0.3481,
+        "ci95_high": 0.5114
+      },
+      "normalized_morph_rouge1_f1": 0.4716,
+      "normalized_morph_rouge2_f1": 0.3943,
+      "normalized_morph_rougeL_f1": 0.4352
+    },
+    "BERT": {
+      "rouge1_precision": 0.3626,
+      "rouge1_recall": 0.3919,
+      "rouge1_f1": {
+        "mean": 0.367,
+        "sd": 0.257,
+        "median": 0.32,
+        "min": 0.0435,
+        "max": 1.0,
+        "ci95_low": 0.2914,
+        "ci95_high": 0.4418
+      },
+      "rouge2_precision": 0.2852,
+      "rouge2_recall": 0.2949,
+      "rouge2_f1": {
+        "mean": 0.283,
+        "sd": 0.2865,
+        "median": 0.2481,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.1993,
+        "ci95_high": 0.3649
+      },
+      "rougeL_precision": 0.3215,
+      "rougeL_recall": 0.3391,
+      "rougeL_f1": {
+        "mean": 0.3221,
+        "sd": 0.2702,
+        "median": 0.2667,
+        "min": 0.0435,
+        "max": 1.0,
+        "ci95_low": 0.2445,
+        "ci95_high": 0.401
+      },
+      "normalized_morph_rouge1_f1": 0.3763,
+      "normalized_morph_rouge2_f1": 0.2843,
+      "normalized_morph_rougeL_f1": 0.3273
+    },
+    "BERT + Position": {
+      "rouge1_precision": 0.4183,
+      "rouge1_recall": 0.4572,
+      "rouge1_f1": {
+        "mean": 0.4267,
+        "sd": 0.2611,
+        "median": 0.3857,
+        "min": 0.0723,
+        "max": 1.0,
+        "ci95_low": 0.3515,
+        "ci95_high": 0.5011
+      },
+      "rouge2_precision": 0.3522,
+      "rouge2_recall": 0.376,
+      "rouge2_f1": {
+        "mean": 0.3554,
+        "sd": 0.2883,
+        "median": 0.3237,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.2714,
+        "ci95_high": 0.437
+      },
+      "rougeL_precision": 0.3865,
+      "rougeL_recall": 0.4169,
+      "rougeL_f1": {
+        "mean": 0.3919,
+        "sd": 0.2701,
+        "median": 0.3579,
+        "min": 0.0482,
+        "max": 1.0,
+        "ci95_low": 0.3143,
+        "ci95_high": 0.4687
+      },
+      "normalized_morph_rouge1_f1": 0.4351,
+      "normalized_morph_rouge2_f1": 0.3563,
+      "normalized_morph_rougeL_f1": 0.3973
+    },
+    "BERT + MMR": {
+      "rouge1_precision": 0.3741,
+      "rouge1_recall": 0.4087,
+      "rouge1_f1": {
+        "mean": 0.3823,
+        "sd": 0.2666,
+        "median": 0.3309,
+        "min": 0.0732,
+        "max": 1.0,
+        "ci95_low": 0.3042,
+        "ci95_high": 0.4592
+      },
+      "rouge2_precision": 0.299,
+      "rouge2_recall": 0.3136,
+      "rouge2_f1": {
+        "mean": 0.3004,
+        "sd": 0.298,
+        "median": 0.25,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.2118,
+        "ci95_high": 0.3872
+      },
+      "rougeL_precision": 0.3349,
+      "rougeL_recall": 0.3569,
+      "rougeL_f1": {
+        "mean": 0.3387,
+        "sd": 0.2806,
+        "median": 0.2923,
+        "min": 0.0465,
+        "max": 1.0,
+        "ci95_low": 0.2565,
+        "ci95_high": 0.4216
+      },
+      "normalized_morph_rouge1_f1": 0.3901,
+      "normalized_morph_rouge2_f1": 0.3012,
+      "normalized_morph_rougeL_f1": 0.3432
+    },
+    "BERT + Position + MMR": {
+      "rouge1_precision": 0.4302,
+      "rouge1_recall": 0.4685,
+      "rouge1_f1": {
+        "mean": 0.4384,
+        "sd": 0.2596,
+        "median": 0.3857,
+        "min": 0.0526,
+        "max": 1.0,
+        "ci95_low": 0.3634,
+        "ci95_high": 0.5124
+      },
+      "rouge2_precision": 0.3657,
+      "rouge2_recall": 0.3884,
+      "rouge2_f1": {
+        "mean": 0.3687,
+        "sd": 0.2875,
+        "median": 0.3333,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.2849,
+        "ci95_high": 0.4515
+      },
+      "rougeL_precision": 0.4015,
+      "rougeL_recall": 0.4318,
+      "rougeL_f1": {
+        "mean": 0.407,
+        "sd": 0.2688,
+        "median": 0.3714,
+        "min": 0.0526,
+        "max": 1.0,
+        "ci95_low": 0.3294,
+        "ci95_high": 0.4833
+      },
+      "normalized_morph_rouge1_f1": 0.4462,
+      "normalized_morph_rouge2_f1": 0.3688,
+      "normalized_morph_rougeL_f1": 0.4108
+    },
+    "SBERT": {
+      "rouge1_precision": 0.3509,
+      "rouge1_recall": 0.3357,
+      "rouge1_f1": {
+        "mean": 0.3359,
+        "sd": 0.2163,
+        "median": 0.32,
+        "min": 0.0333,
+        "max": 0.766,
+        "ci95_low": 0.2761,
+        "ci95_high": 0.399
+      },
+      "rouge2_precision": 0.2646,
+      "rouge2_recall": 0.2468,
+      "rouge2_f1": {
+        "mean": 0.2506,
+        "sd": 0.2385,
+        "median": 0.2511,
+        "min": 0.0,
+        "max": 0.7482,
+        "ci95_low": 0.1838,
+        "ci95_high": 0.3176
+      },
+      "rougeL_precision": 0.31,
+      "rougeL_recall": 0.2943,
+      "rougeL_f1": {
+        "mean": 0.2957,
+        "sd": 0.2203,
+        "median": 0.2933,
+        "min": 0.0238,
+        "max": 0.766,
+        "ci95_low": 0.2339,
+        "ci95_high": 0.3571
+      },
+      "normalized_morph_rouge1_f1": 0.3492,
+      "normalized_morph_rouge2_f1": 0.2526,
+      "normalized_morph_rougeL_f1": 0.3034
+    },
+    "SBERT + Position": {
+      "rouge1_precision": 0.3772,
+      "rouge1_recall": 0.3514,
+      "rouge1_f1": {
+        "mean": 0.3565,
+        "sd": 0.234,
+        "median": 0.3077,
+        "min": 0.0333,
+        "max": 0.766,
+        "ci95_low": 0.2885,
+        "ci95_high": 0.4217
+      },
+      "rouge2_precision": 0.2947,
+      "rouge2_recall": 0.269,
+      "rouge2_f1": {
+        "mean": 0.2765,
+        "sd": 0.2627,
+        "median": 0.2294,
+        "min": 0.0,
+        "max": 0.7482,
+        "ci95_low": 0.2004,
+        "ci95_high": 0.3508
+      },
+      "rougeL_precision": 0.3437,
+      "rougeL_recall": 0.3171,
+      "rougeL_f1": {
+        "mean": 0.3234,
+        "sd": 0.2412,
+        "median": 0.3,
+        "min": 0.0333,
+        "max": 0.766,
+        "ci95_low": 0.2542,
+        "ci95_high": 0.391
+      },
+      "normalized_morph_rouge1_f1": 0.3711,
+      "normalized_morph_rouge2_f1": 0.2797,
+      "normalized_morph_rougeL_f1": 0.3306
+    },
+    "SBERT + MMR": {
+      "rouge1_precision": 0.3738,
+      "rouge1_recall": 0.356,
+      "rouge1_f1": {
+        "mean": 0.3581,
+        "sd": 0.2283,
+        "median": 0.3307,
+        "min": 0.0548,
+        "max": 0.766,
+        "ci95_low": 0.2923,
+        "ci95_high": 0.424
+      },
+      "rouge2_precision": 0.2836,
+      "rouge2_recall": 0.2655,
+      "rouge2_f1": {
+        "mean": 0.2699,
+        "sd": 0.2522,
+        "median": 0.2294,
+        "min": 0.0,
+        "max": 0.7482,
+        "ci95_low": 0.1983,
+        "ci95_high": 0.3428
+      },
+      "rougeL_precision": 0.3331,
+      "rougeL_recall": 0.3148,
+      "rougeL_f1": {
+        "mean": 0.3178,
+        "sd": 0.234,
+        "median": 0.3,
+        "min": 0.0274,
+        "max": 0.766,
+        "ci95_low": 0.2507,
+        "ci95_high": 0.3847
+      },
+      "normalized_morph_rouge1_f1": 0.3702,
+      "normalized_morph_rouge2_f1": 0.2719,
+      "normalized_morph_rougeL_f1": 0.3237
+    },
+    "SBERT + Position + MMR": {
+      "rouge1_precision": 0.378,
+      "rouge1_recall": 0.3568,
+      "rouge1_f1": {
+        "mean": 0.3611,
+        "sd": 0.2396,
+        "median": 0.3307,
+        "min": 0.0333,
+        "max": 1.0,
+        "ci95_low": 0.2937,
+        "ci95_high": 0.429
+      },
+      "rouge2_precision": 0.2958,
+      "rouge2_recall": 0.2745,
+      "rouge2_f1": {
+        "mean": 0.2809,
+        "sd": 0.2687,
+        "median": 0.2632,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.2034,
+        "ci95_high": 0.3582
+      },
+      "rougeL_precision": 0.3465,
+      "rougeL_recall": 0.3251,
+      "rougeL_f1": {
+        "mean": 0.3301,
+        "sd": 0.2477,
+        "median": 0.3077,
+        "min": 0.0333,
+        "max": 1.0,
+        "ci95_low": 0.2603,
+        "ci95_high": 0.4005
+      },
+      "normalized_morph_rouge1_f1": 0.3748,
+      "normalized_morph_rouge2_f1": 0.2837,
+      "normalized_morph_rougeL_f1": 0.3363
+    }
+  },
+  "paired_wilcoxon_rougeL_tests": [
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 18,
+      "mean_a": 0.3905,
+      "mean_b": 0.4004,
+      "mean_diff_b_minus_a": 0.0099,
+      "diff_ci95_low": -0.0297,
+      "diff_ci95_high": 0.0502,
+      "cohens_dz": 0.0736,
+      "wilcoxon_stat": 74.0,
+      "p_value_raw": 0.639694,
+      "comparison": "TF-IDF + Position vs TF-IDF (ROUGE-L F1)",
+      "method_a": "TF-IDF",
+      "method_b": "TF-IDF + Position",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 13,
+      "mean_a": 0.3905,
+      "mean_b": 0.4215,
+      "mean_diff_b_minus_a": 0.031,
+      "diff_ci95_low": 0.0002,
+      "diff_ci95_high": 0.0655,
+      "cohens_dz": 0.2792,
+      "wilcoxon_stat": 15.0,
+      "p_value_raw": 0.032715,
+      "comparison": "TF-IDF + MMR vs TF-IDF (ROUGE-L F1)",
+      "method_a": "TF-IDF",
+      "method_b": "TF-IDF + MMR",
+      "p_value_holm": 0.392578,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 23,
+      "mean_a": 0.3905,
+      "mean_b": 0.4093,
+      "mean_diff_b_minus_a": 0.0187,
+      "diff_ci95_low": -0.0297,
+      "diff_ci95_high": 0.0649,
+      "cohens_dz": 0.1188,
+      "wilcoxon_stat": 106.0,
+      "p_value_raw": 0.344685,
+      "comparison": "TF-IDF + Position + MMR vs TF-IDF (ROUGE-L F1)",
+      "method_a": "TF-IDF",
+      "method_b": "TF-IDF + Position + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 16,
+      "mean_a": 0.4191,
+      "mean_b": 0.4162,
+      "mean_diff_b_minus_a": -0.0029,
+      "diff_ci95_low": -0.0393,
+      "diff_ci95_high": 0.0351,
+      "cohens_dz": -0.0222,
+      "wilcoxon_stat": 62.0,
+      "p_value_raw": 0.781952,
+      "comparison": "TextRank + Position vs TextRank (ROUGE-L F1)",
+      "method_a": "TextRank",
+      "method_b": "TextRank + Position",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 9,
+      "mean_a": 0.4191,
+      "mean_b": 0.4259,
+      "mean_diff_b_minus_a": 0.0068,
+      "diff_ci95_low": -0.0147,
+      "diff_ci95_high": 0.0276,
+      "cohens_dz": 0.0949,
+      "wilcoxon_stat": 13.0,
+      "p_value_raw": 0.300781,
+      "comparison": "TextRank + MMR vs TextRank (ROUGE-L F1)",
+      "method_a": "TextRank",
+      "method_b": "TextRank + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 22,
+      "mean_a": 0.4191,
+      "mean_b": 0.4193,
+      "mean_diff_b_minus_a": 0.0002,
+      "diff_ci95_low": -0.0329,
+      "diff_ci95_high": 0.0328,
+      "cohens_dz": 0.0022,
+      "wilcoxon_stat": 118.0,
+      "p_value_raw": 0.799034,
+      "comparison": "TextRank + Position + MMR vs TextRank (ROUGE-L F1)",
+      "method_a": "TextRank",
+      "method_b": "TextRank + Position + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 14,
+      "mean_a": 0.4408,
+      "mean_b": 0.4497,
+      "mean_diff_b_minus_a": 0.0088,
+      "diff_ci95_low": -0.0227,
+      "diff_ci95_high": 0.0422,
+      "cohens_dz": 0.0797,
+      "wilcoxon_stat": 41.0,
+      "p_value_raw": 0.501587,
+      "comparison": "LexRank + Position vs LexRank (ROUGE-L F1)",
+      "method_a": "LexRank",
+      "method_b": "LexRank + Position",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 22,
+      "mean_a": 0.4408,
+      "mean_b": 0.3971,
+      "mean_diff_b_minus_a": -0.0438,
+      "diff_ci95_low": -0.0935,
+      "diff_ci95_high": 0.0085,
+      "cohens_dz": -0.2494,
+      "wilcoxon_stat": 67.0,
+      "p_value_raw": 0.054245,
+      "comparison": "LexRank + MMR vs LexRank (ROUGE-L F1)",
+      "method_a": "LexRank",
+      "method_b": "LexRank + MMR",
+      "p_value_holm": 0.542455,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 20,
+      "mean_a": 0.4408,
+      "mean_b": 0.4324,
+      "mean_diff_b_minus_a": -0.0085,
+      "diff_ci95_low": -0.0508,
+      "diff_ci95_high": 0.0332,
+      "cohens_dz": -0.0591,
+      "wilcoxon_stat": 98.0,
+      "p_value_raw": 0.812355,
+      "comparison": "LexRank + Position + MMR vs LexRank (ROUGE-L F1)",
+      "method_a": "LexRank",
+      "method_b": "LexRank + Position + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 24,
+      "mean_a": 0.3221,
+      "mean_b": 0.3919,
+      "mean_diff_b_minus_a": 0.0698,
+      "diff_ci95_low": 0.0324,
+      "diff_ci95_high": 0.1132,
+      "cohens_dz": 0.4892,
+      "wilcoxon_stat": 59.0,
+      "p_value_raw": 0.007921,
+      "comparison": "BERT + Position vs BERT (ROUGE-L F1)",
+      "method_a": "BERT",
+      "method_b": "BERT + Position",
+      "p_value_holm": 0.110887,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 8,
+      "mean_a": 0.3221,
+      "mean_b": 0.3387,
+      "mean_diff_b_minus_a": 0.0167,
+      "diff_ci95_low": -0.0021,
+      "diff_ci95_high": 0.0441,
+      "cohens_dz": 0.1953,
+      "wilcoxon_stat": 16.0,
+      "p_value_raw": 0.84375,
+      "comparison": "BERT + MMR vs BERT (ROUGE-L F1)",
+      "method_a": "BERT",
+      "method_b": "BERT + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 27,
+      "mean_a": 0.3221,
+      "mean_b": 0.407,
+      "mean_diff_b_minus_a": 0.0849,
+      "diff_ci95_low": 0.0456,
+      "diff_ci95_high": 0.1276,
+      "cohens_dz": 0.5951,
+      "wilcoxon_stat": 50.0,
+      "p_value_raw": 0.000427,
+      "comparison": "BERT + Position + MMR vs BERT (ROUGE-L F1)",
+      "method_a": "BERT",
+      "method_b": "BERT + Position + MMR",
+      "p_value_holm": 0.006408,
+      "significant_at_0_05": true
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 21,
+      "mean_a": 0.2957,
+      "mean_b": 0.3234,
+      "mean_diff_b_minus_a": 0.0278,
+      "diff_ci95_low": 0.0063,
+      "diff_ci95_high": 0.0529,
+      "cohens_dz": 0.3519,
+      "wilcoxon_stat": 51.0,
+      "p_value_raw": 0.023854,
+      "comparison": "SBERT + Position vs SBERT (ROUGE-L F1)",
+      "method_a": "SBERT",
+      "method_b": "SBERT + Position",
+      "p_value_holm": 0.310105,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 19,
+      "mean_a": 0.2957,
+      "mean_b": 0.3178,
+      "mean_diff_b_minus_a": 0.0221,
+      "diff_ci95_low": -0.0001,
+      "diff_ci95_high": 0.0487,
+      "cohens_dz": 0.2712,
+      "wilcoxon_stat": 56.0,
+      "p_value_raw": 0.123188,
+      "comparison": "SBERT + MMR vs SBERT (ROUGE-L F1)",
+      "method_a": "SBERT",
+      "method_b": "SBERT + MMR",
+      "p_value_holm": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "n_pairs": 45,
+      "non_zero_pairs": 23,
+      "mean_a": 0.2957,
+      "mean_b": 0.3301,
+      "mean_diff_b_minus_a": 0.0344,
+      "diff_ci95_low": 0.0055,
+      "diff_ci95_high": 0.0676,
+      "cohens_dz": 0.3185,
+      "wilcoxon_stat": 72.0,
+      "p_value_raw": 0.044876,
+      "comparison": "SBERT + Position + MMR vs SBERT (ROUGE-L F1)",
+      "method_a": "SBERT",
+      "method_b": "SBERT + Position + MMR",
+      "p_value_holm": 0.493634,
+      "significant_at_0_05": false
+    }
+  ],
+  "verification_audit": [
+    {
+      "article_id": 2210,
+      "selected_sentence_indices": [
+        0,
+        2,
+        4
+      ],
+      "reference_summary": [
+        "“Playtime” олон улсын хөгжмийн наадам 21 дэх жилийн ойгоо ирэх долоодугаар сарын 2-4-ний өдрүүдэд зохион байгуулахаар болсон.",
+        "Харин наадмын энэ жилийн эхний “Pre-event”-ийг энэ Ням гарагт буюу дөрөвдүгээр сарын 12-нд Д.Сүхбаатарын талбайд зохион байгуулахаар болжээ.",
+        "Соёлын аялал жуулчлалыг хөгжүүлэх, Улаанбаатар хотыг хөгжмийн хот болгох зорилгын хүрээнд зохион байгуулдаг уг наадамд энэ жил 15 орны 30 гаруй хамтлаг, уран бүтээлчид оролцохоо мэдэгджээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2122,
+      "selected_sentence_indices": [
+        0,
+        1,
+        2
+      ],
+      "reference_summary": [
+        "Монголын бүжгийн урлагийн тайзнаа 10 жилийн турш өөрийн өнгө төрхөө бүтээж ирсэн Nomadic Ballet Production энэ жил 10 жилийн ойгоо тэмдэглэж байна.",
+        "Энэхүү ойгоо тохиолдуулан UG Events-тэй хамтран“GRANDEUR” Contemporary BalletShow-г UG Palace танхимд 9-р сарын 11-12-ны өдрүүдэд үзэгчдэдээ толилуулахаар болсон байна.",
+        "“GRANDEUR” бол сонгодог балетын нарийн техник, contemporary dance-ийн чөлөөт хөдөлгөөн, орчин үеийн тайзны шийдлийг нэгэн тайзнаа хослуулсан шинэ мэдрэмж, шинэ бүтээлүүдээс бүрдэх онцгой тоглолт юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2503,
+      "selected_sentence_indices": [
+        0,
+        2,
+        7
+      ],
+      "reference_summary": [
+        "Улаанбаатар хотын худалдааны танхимаас Дэлхий нийтийг хамарсан COVID19 халдварын улмаас үүссэн эдийн засгийн хүндрэл, хямралыг хамтдаа даван туулахын төлөө ХЯМРАЛЫН ЭСРЭГ ХАМТДАА аяныг зарлаад байна.",
+        "Тухайлбал “Петровис” ХХК-ийн хамт олон 40 сая төгрөгийн үнэ бүхий 3000 түргэвчилсэн оношлуур, Улаанбаатар хот болон 21 аймаг, Багануур дүүргийн Онцгой байдлынн хэлтэст нийт 15 сая төгрөгийн шатахуун хандивлажээ.",
+        "Түүнчлэн 9000 харилцагчийн 151 тэрбум төгрөгийн зээлийн төлбөрийн хугацааг өөрчилж, нөхцөл өөрчилсний шимтгэлээс чөлөөлжээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2599,
+      "selected_sentence_indices": [
+        6,
+        13,
+        42
+      ],
+      "reference_summary": [
+        "Хүний амьдралын хугацаа бол товчхондоо, хариуцлагын хугацаа л юм.",
+        "Бид нэг маань нэгнийхээ толгой дээр байх гэж, нөгөө нь нөгөөгийнхөө хөл дор байхгүй гэж тэмцэлдэхээр амьдрах бус, бүгдээрээ нэг ижил аавын хүүхдүүд шиг санаа эвлэн нэгдээд улсаа дэлхийд тоолгох, бусдын адил хэмжээнд үнэлүүлэхийн төлөө тэмцэж амьдрах хэрэгтэй байгаа шүү дээ!",
+        "Бидний сайхан эх орон хөгжил буурай байдаг, бид “алтан дээр сандайлсан зээлдэгчид” байдаг, бид Эзэн Чингисийн Монголоос хойших түүхэндээ дандаа бусдаас хараат, төрийн болоод эдийн засгийн тусгаар тогтнолгүй үргэлжилсэн түүхтэй явж ирсний үндсэн шалтгаан гэвэл бид бие биеэ муу хайрлаж ирсэн, бие биеэ хайрлах сэтгэлээр дутаж байсанд оршиж байсан байхаа магадгүй юм шүү."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1643,
+      "selected_sentence_indices": [
+        0,
+        3,
+        7
+      ],
+      "reference_summary": [
+        "Хүссэн бэлгээ 100% OFF нөхцөлөөр авах боломжтой Юнивишнийн Flash Deals урамшуулал хоёр дахь жилдээ үргэлжилж байна.",
+        "Учир нь Flash Deals урамшууллын 3-р үеийн бэлгийн эзэд10-р сарын 5-ны 21:00 цагттодрох болно.",
+        "Та Flash Deals цэсээс кино үзэх, кино багц болон апп идэвхжүүлэх бүрдээ оноо цуглуулна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1655,
+      "selected_sentence_indices": [
+        4,
+        5,
+        9
+      ],
+      "reference_summary": [
+        "Эдгээр бодит хэрэгцээнд нийцүүлэн CU Eco Friendly жишиг салбар Богдхан уулын алхалтын замд ойрхон үүд хаалгаа нээлээ.",
+        "CU Eco Friendly салбар нь хэрэглэгчдийн өдөр тутмын хэрэгцээг хангахаас гадна байгаль орчинд үзүүлэх сөрөг нөлөөллийг бууруулах, нөөцийг үр ашигтай ашиглах, зөв хэрэглээг дэмжих шийдлүүдийг өдөр тутмын үйл ажиллагаандаа тусгаснаараа онцлогтой.",
+        "Богдхан уулын салбар нь ууланд алхахаар ирсэн иргэдэд шаардлагатай үйлчилгээг ойртуулахын зэрэгцээ хүүхэдтэй гэр бүлүүдэд зориулсан хүүхэд хуурайлах тусгай өрөөтэй CU-ийн анхны салбар болж байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2418,
+      "selected_sentence_indices": [
+        1,
+        2,
+        3
+      ],
+      "reference_summary": [
+        "Очиж үзээгүй газруудаараа аялж, юм үзэж нүд тайлж, туршлага хуримтлуулах нь таны харах өнцгийг өөрчилж, бодол сэтгэлгээ тань тэлдэг.",
+        "Тэгвэл өчигдөр\"FuckUp Nights\"-ийн 11 дэхь удаагийн арга хэмжээнд бид бүхнээс хамаагүй олон газар очиж, янз бүрийн бэрхшээлүүдтэй нүүр тулж байсан хүмүүс ирж сонирхолтой түүхүүдээсээ хуваалцсан юм.",
+        "Энэ удаагийн зочноор Альпинист, ОУХМ, Их Эмч Л.Баярсайхан, Интерьер Дизайнер Б.Энэрэл, Google Street View төслийг Монголд хэрэгжүүлэгч С.Нацагдорж, Олон улс судлаач, монгол бадарчин Ж.Золбаяр (Амай) нар оролцож залуучуудтай нэгэн оройг өнгөрөөлөө."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2379,
+      "selected_sentence_indices": [
+        0,
+        10,
+        23
+      ],
+      "reference_summary": [
+        "Монгол ТВ-ийн \"Нүүдэл шийдэл\" нэвтрүүлгийн энэ долоо хоногийн дугаараар \"Залуу сонгогчид хэнийг дэмжих вэ?\" сэдвээр хэлэлцүүлэг хийлээ.",
+        "Харин сонгуульд өгсөн амлалтыг нь тэр хүнээс эргүүлээд асуудаг, түүний араас хөөцөлддөг, биелүүлээгүй бол сольж хариуцлага хүлээлгэдэг ийм дадал хэвшлийг бид суулгах хэрэгтэй.",
+        "Залуучуудын хувьд тулгамдаж буй асуудал бол Боловсрол, хот төлөвлөлт, хуулийн тэгш бус байдал юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1723,
+      "selected_sentence_indices": [
+        0,
+        1,
+        11
+      ],
+      "reference_summary": [
+        "Хувь хүний нууцад халдах болон задруулах нь гэмт хэрэгт тооцогдоно.",
+        "Эрүүгийн хуулийн 13.10 дугаар зүйлд “Хувь хүний нууцад халдах”, 13.11 дүгээр зүйлд “Хувь хүний нууцыг задруулах” гэмт хэргийг тус тус хуульчилсан байдаг.",
+        "1.Хувь хүний хуулиар хамгаалагдсан нууцыг олж мэдсэн хүн өөрийнх нь зөвшөөрөлгүйгээр задруулсан бол нэг мянга гурван зуун тавин нэгжээс арван мянган нэгжтэй тэнцэх хэмжээний төгрөгөөр торгох, эсхүл зургаан сараас хоёр жил хүртэл хугацаагаар зорчих эрхийг хязгаарлах, эсхүл зургаан сараас хоёр жил хүртэл хугацаагаар хорих ял шийтгэнэ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1778,
+      "selected_sentence_indices": [
+        8,
+        9,
+        24
+      ],
+      "reference_summary": [
+        "Улсын хэмжээнд энэ оны эхний хагас жилийн байдлаар насанд хүрээгүй хүний эсрэг үйлдсэн хүчиндэх гэмт хэрэг 187 бүртгэгдсэн.",
+        "Үүнээс бага насны /14-с доош/ хүүхдийн эсрэг үйлдсэн хүчиндэх гэмт хэрэг 104 бүртгэгдсэн байна.",
+        "Иймд эцэг, эх, асран хамгаалагчид хүүхэдтэйгээ нас, сэтгэхүйн онцлогт нь тохируулан тогтмол ярилцаж, биеийн халдашгүй байдал, өөрийгөө хамгаалах арга барилын талаар ойлголт, мэдлэг олгох, хүүхдийн цахим хэрэглээнд хяналт тавих, хувийн мэдээлэл, зураг, дүрс бичлэгийг бусдад илгээхгүй байхыг зөвлөх, хүүхдийг харгалзах хүнгүйгээр олон нийтийн газар болон нийтийн тээврийн хэрэгслээр зорчуулахгүй байх, хаана, хэнтэй, ямар орчинд цагийг өнгөрүүлж байгааг тогтмол анхаарах, хяналт тавих шаардлагатай."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 428,
+      "selected_sentence_indices": [
+        0,
+        1,
+        3
+      ],
+      "reference_summary": [
+        "Энэ онд Улаанбаатар хотод аялал жуулчлалын 19 арга хэмжээг зохион байгуулж, 300 гаруй мянган хүн үзэж сонирхжээ.",
+        "Монгол Улсад 2026 оны есдүгээр сарын 1-ний байдлаар нийт 737,338 жуулчин ирсэн нь өмнөх оны мөн үеэс 258,886 жуулчнаар буюу 54.1 хувиар өссөн үзүүлэлт болсон байна.",
+        "НЗДТГ-ын хэвлэл мэдээлэл, олон нийттэй харилцах хэлтсээсмэдээлснээр нийт жуулчдын 60-70 хувь нь Улаанбаатар хотоор дайран өнгөрч байгаа бөгөөд энэ жил шууд нислэгтэй хотуудын тоо нэмэгдсэн нь жуулчдын тоонд нөлөөлсөн гэж дүгнэжээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 445,
+      "selected_sentence_indices": [
+        0,
+        2,
+        7
+      ],
+      "reference_summary": [
+        "Монголын Банкны Холбоо(МБХ)-ноос 2026 оны хагас жилийн тайлангаа \"Шоконд бэлэн үү\" сэдвээр танилцууллаа.",
+        "Үүнээс улбаалж Оросын Холбооны Улс(ОХУ)-д газрын тос боловсруулах өдрийн хүчин чадал нь 28 хувь буурч, 89 мужийнх нь 58-д шатахууны хязгаарлалт хэрэгжиж байна.",
+        "Ургац хураах цаг болж байна, ялгаагүй л дизель хэрэгтэй.Дизель түлш тасалдах, үнэ нь өсөх тохиолдолд эдийн засагт томоохон цохилт болох эрсдэл бий."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1277,
+      "selected_sentence_indices": [
+        0,
+        3,
+        9
+      ],
+      "reference_summary": [
+        "2026-2027 оны хичээлийн шинэ жилийн бүтцийн талаар Боловсролын Яамнаас мэдээллээ.",
+        "Хичээлийн жилийн бүтцийг дөрвөн улиралтай болгож зохион байгуулж байна.",
+        "Иймд бие даалтын долоо хоногийг нийслэлд хоёрдугаар улирлын төгсгөлд зохион байгуулна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1197,
+      "selected_sentence_indices": [
+        5,
+        8,
+        29
+      ],
+      "reference_summary": [
+        "Тийм учраас хүүхдүүдээ шинэ зуунд бэлтгэхийн тулд JET SCHOOL OF ENGLISH гучин нэг дэх хичээлийн жилээ “JET UNLOCKED” нэртэйгээр хамгийн орчин үеийн шинэ хөтөлбөр, шинэ заах арга, технологи, шинэ боломжуудаар дүүрэн эхлүүлэхэд бэлэн болоод байна.",
+        "2026–2027 оны хичээлийн жилээс хэрэгжиж эхлэх шинэ хөтөлбөр нь зөвхөн англи хэлний сургалт биш, харин хүүхдэд англи хэлнээс гадна үндсэн сургуулиа солихгүйгээр Cambridge олон улсын хөтөлбөрөөр суралцах, цаашдаа их, дээд сургуульд нэн шаардлагатай академик чадвараа хөгжүүлэх, IELTS шалгалтын бэлтгэлээ хэрэгцээндээ тохируулан сонгох, нийгэм-сэтгэл зүйн боловсрол эзэмших зэрэг илүү олон боломжийг нэг дор бүрдүүлж байна.",
+        "2026–2027 оны хичээлийн жилд олон улсын хөтөлбөрийг нэвтрүүлж, шинэчилж байгаатай холбоотойгоор нийт багш нарын 50 хувийг гадаад багш нараар бүрдүүлж, харин монгол багш нар таваас доошгүй жил ажилласан туршлагатай, олон улсад англи хэл заах эрхтэй чадварлаг багш нараар бүрдүүлсэн болно."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2358,
+      "selected_sentence_indices": [
+        1,
+        8,
+        9
+      ],
+      "reference_summary": [
+        "Тэрбээр өглөө бүр нэг цаг гаруй хугацаанд дасгал хийж, стресс, дарамтаас салдаг гэнэ.",
+        "Гэхдээ гүйх үеэр өглөө сонссон мэдээнүүд толгойд нь эргэлдэж, маш их зүйл бодоход хүргэдэг байсан гэнэ.",
+        "Тиймээс тэр бодол санаагаа чөлөөлөхийн тулд сүүлийн үед MMA (mixed martial art) буюу холимог тулааны спортын дасгал хийдэг болжээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2281,
+      "selected_sentence_indices": [
+        3,
+        11,
+        19
+      ],
+      "reference_summary": [
+        "Кюбаны хувьд эрүүл өтлөхөд шаардлагатай гол зүйл нь дасгал хөдөлгөөн гэнэ.",
+        "Кюбан 2019 оноос эхлэн махнаас гарч, цагаан хоолтон болжээ.",
+        "Эрүүл хооллохын хажуугаар үрэвсэл дарж, нойроо чанаржуулахын тулд нэмэлт амин дэм хэрэглэдгээ Кюбан ярьжээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1971,
+      "selected_sentence_indices": [
+        3,
+        4,
+        6
+      ],
+      "reference_summary": [
+        "ХЭҮК-ын гишүүн Б.Энхболд\"2024 оны нэгдүгээр сарын 11-25-ны хооронд үргэлжилсэн нийт гурван ялгаатай шаардлага бүхий жагсаал цуглаанд хуульд заасан бүрэн эрхийнхээ хүрээнд ажиглалт хийж, дүгнэлт гаргалаа.",
+        "Морьтой жагсаалд гурван хүүхэд оролцсон.",
+        "Гэтэл үүнийг зөрчиж, тухайн жагсаалд бага насны хүүхэд оролцуулсныг ХЭҮК хүүхдийн эрхийн зөрчил гэж үзэж байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1931,
+      "selected_sentence_indices": [
+        1,
+        9,
+        13
+      ],
+      "reference_summary": [
+        "Өнгөрсөн жил 1,311 гомдол мэдээллийг ХЭҮК хүлээн авснаас 70 орчим гомдол нь ахмадуудаас иржээ.",
+        "Манай улсын ахмадын тоо нэмэгдэхийн хэрээр асруулах шаардлагатай ахмадын тоо жилээс жилд өсөж байгаа ч тэдэнд үзүүлж буй үйлчилгээний төрөл, хүртээмж хангалтгүй байсан.",
+        "Үүнд ахмад настанд цогц үйлчилгээ үзүүлэх асуудлыг хуульчилж, үйлчилгээний төрөл хэлбэрүүд нэмэгдсэн байгаа."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1462,
+      "selected_sentence_indices": [
+        0,
+        1,
+        4
+      ],
+      "reference_summary": [
+        "Санхүүгийн зохицуулах хорооны 2022 оны 145 дугаар тогтоолоор “Компанийн засаглалын кодекс” шинэчлэгдэн батлагдсанаар нээлттэй хувьцаат компаниуд уг кодексийг дагаж мөрдөх үүргийг хүлээсэн.",
+        "“Монголын хөрөнгийн бирж” ХК-ийн 1, 2 дугаар ангиллын 68 ХК, 3 дугаар ангилалд бүртгэлтэй 40 ХК, нийт 108 ХК-ийн кодексийн хэрэгжилтийн тайланг хянан баталгаажуулахад, 2023 оны 1 дүгээр улирлын байдлаар кодексийн хэрэгжилтийн анхны буюу нөхцөл байдлын үнэлгээ 53.3 хувийн гүйцэтгэлтэй байсан бол Санхүүгийн зохицуулах хорооноос тайлангийн хариугаар компани тус бүрд зөвлөмж, чиглэл, хугацаатай үүрэг даалгавар өгч, 6 дугаар сард биелэлтийг нь тооцсон давтан үнэлгээгээр кодексийн хэрэгжилт дунджаар 12.7 хувиар өслөө.",
+        "Хорооноос кодексийн хэрэгжилтийн үнэлгээний нэгдсэн тайланг тогтмол гаргах ба судалгааны үр дүнг компанийн засаглалын зохицуулалтын орчныг боловсронгуй болгоход дүн шинжилгээ хийх, олон нийтэд мэдээлэл өгөхөд зориулж ашиглана."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1469,
+      "selected_sentence_indices": [
+        2,
+        4,
+        10
+      ],
+      "reference_summary": [
+        "Энэ хүрээнд “Өрийн хэрэгслийн журам”-ыг шинээр баталж, бонд гаргагч нь санхүүжих чадавхын зэрэглэл тогтоолгосон барьцаагүйгээр бонд гаргах зохицуулалтуудыг шинээр бий болгосон.",
+        "Харин өнөөдрийн ээлжит хуралдаанаар бонд гаргагч нь дотоодын санхүүгийн зэрэглэл тогтоогч компаниар зэрэглэл тогтоолгож, аливаа барьцаагүйгээр гаргаж буй анхны өрийн хэрэгслийг бүртгэлээ.",
+        "Үүний нэг илрэл нь мөн өнөөдрийн хуралдаанаар анхны хамтын биржээр арилжаалагддаг хөрөнгө оруулалтын санг үүсгэн байгуулах баримт бичгийг бүртгэсэн явдал юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1841,
+      "selected_sentence_indices": [
+        0,
+        2,
+        12
+      ],
+      "reference_summary": [
+        "“НҮБ-ын Цөлжилттэй тэмцэх тухай конвенцын Талуудын 17 дугаар бага хурал (UNCCD COP17)” энэ сарын 17-28-ны өдрүүдэд Улаанбаатар хотод болно.",
+        "Нийслэлээс “COP17”-ын үндсэн арга хэмжээг зохион байгуулах “Хөх бүс”-ийн түр байгууламж, барилга угсралт болон бэлтгэл ажлыг хариуцан ажиллаж буй.Өнөөдрийн байдлаар хурлын бэлтгэл ажил 95 хувийн гүйцэтгэлтэй үргэлжилж байна.",
+        "Өөрөөр хэлбэл, улс орнууд цөлжилт, газрын доройтол, ган гачиг, бэлчээрийн менежмент, газрын нөхөн сэргээлт зэрэг дэлхий нийтийн өмнө тулгамдаж буй асуудлаар албан ёсны хэлэлцээ хийж, нэгдсэн шийдвэрт хүрэх үндсэн талбай юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1855,
+      "selected_sentence_indices": [
+        0,
+        5,
+        12
+      ],
+      "reference_summary": [
+        "Нэгдсэн Үндэстний Байгууллага(НҮБ)-ын Цөлжилттэй тэмцэх конвенцын талуудын 17 дугаар бага хурал (UNCCD COP17) Улаанбаатар хотод наймдугаар сарын 17-28-нд зохион байгуулагдана.",
+        "Уг гэрээг нь сунгаагүй.",
+        "Үлдэгдэл 430 орчим сая төгрөгийн санхүүжилт нь төлөгдөөгүй үлдсэн."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 717,
+      "selected_sentence_indices": [
+        0,
+        2,
+        4
+      ],
+      "reference_summary": [
+        "Үндэсний их баяр наадмын өдрүүд буюу 2026 оны долдугаар сарын 10-13-ны хооронд Гэмтэл Согог Судлалын Үндэсний Төв(ГССҮТ) болон салбар эмнэлгийн яаралтай тусламжийн тасагт нийт 2,006 хүн тусламж үйлчилгээ авчээ.",
+        "Баярын наадмын үеэр зам тээврийн ослын улмаас нийт 370 хүн яаралтай тусламж авснаас насанд хүрэгсэд 230, 0-18 насны хүүхэд 140 байна.",
+        "Харин уралдааны мориноос унаж гэмтсэн таван хүүхэд байгаа юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 755,
+      "selected_sentence_indices": [
+        0,
+        1,
+        5
+      ],
+      "reference_summary": [
+        "Хүүхдийн осол, гэмтлийн шалтгаан нөхцөл ба урьдчилан сэргийлэлтийн талаар Гэмтэл Согог Судлалын Үндэсний Төв (ГССҮТ)-өөс өнөөдөр хэвлэлийн хурал зарлаж, дараах мэдээллийг хүргэлээ.",
+        "Гэмтэх үед ЮУТАЙ ЯВЖ байсан?",
+        "ГССҮТ-ийн эмч П.Батнаранхэлэхдээ \"Энэ төрлийн хэрэгслийг унаж бэртсэнээс үүдэн хүүхдүүд зөөлөн эдийн гэмтэл авчхаад эцэг эхээсээ нуух тохиолдлууд их гарч байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1166,
+      "selected_sentence_indices": [
+        0,
+        2,
+        5
+      ],
+      "reference_summary": [
+        "Эртний нийслэл Хархорум хотыг сэргээн байгуулахаар болоод буй.",
+        "Тэрбээр \"Жуулчид Хархорин суман дээр очоод Эрдэнэзуу хийд, музей ороод явдаг.",
+        "Түүнийг өнөөдрийг хүртэл ашиглаагүй байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1096,
+      "selected_sentence_indices": [
+        0,
+        19,
+        21
+      ],
+      "reference_summary": [
+        "\"Дэлхийн II дайны төгсгөл: Чөлөөлөх дайны түүхийн судалгаа\" олон улсын эрдэм шинжилгээний хурал Үндэсний батлан хамгаалахын их сургуулийн “Сүбээдэй” хурлын танхимд өнөөдөр зохион байгуулагдлаа.",
+        "БНМАУ ньтусгаар тогтнолоо зарласан боловч олон улсын эрх зүйн хувьд хүлээн зөвшөөрөгдөөгүй байлаа.",
+        "Чөлөөлөх дайнд оролцох асуудал Монголын хувь заяад маш чухал байсан учраас 1945 оны долоодугаар сард Х.Чойбалсанг БНМАУ-ын ерөнхийлөгч гэдэг утгаар ЗХУ урьж, төрийн тэргүүний түвшинд хүлээн авсан."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2659,
+      "selected_sentence_indices": [
+        4,
+        12,
+        26
+      ],
+      "reference_summary": [
+        "Тус станцыг 116МВт-аар өргөтгөх одоогийн төсөл нь Монгол Улсын Засгийн газраас хэрэгжүүлж байгаа Шинэ сэргэлтийн бодлогын Эрчим хүчний сэргэлтийн зорилтод тусгагдсан, нийслэл хотын дулааны эрчим хүчний дутагдлыг нөхөх зорилготой.",
+        "“Ди Би Эм лизинг” ХХК нь энэхүү төслийг санхүүжүүлэхдээ холбогдох арга хэмжээг авч хэрэгжүүлсний үр дүнд төгрөгөөр санхүүжүүлж, “Амгалан дулааны станц” ТӨХК-ийг ханшийн эрсдэлд орохоос урьдчилан сэргийлж чадсан.",
+        "Харин энэхүү өргөтгөл ашиглалтад орсноор 145 хэрэглэгчийн 73.6 Гкал/ц-ийн ачаалал буюу 12,000 орчим айл өрхийн орон сууцны шинэ хороолол, 14 сургууль, цэцэрлэгийг төвлөрсөн дулааны эрчим хүчээр хангах боломж бүрдэж байгаагийн зэрэгцээ нам даралтын халаалтын 40 гаруй зуухыг зогсоож, 32 ажлын байр шинээр бий болж байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1383,
+      "selected_sentence_indices": [
+        0,
+        3,
+        5
+      ],
+      "reference_summary": [
+        "2025 оны эхний найман сарын дүнгээр Монгол Улсын гадаад худалдааны нийт бараа эргэлт 16.6 тэрбум ам.доллар байгааг Гаалийн Ерөнхий Газраас мэдээллээ.",
+        "Дээр дурдсан хугацаанд 1.45 сая тонн зэсийн хүдэр, баяжмал экспортолж, 3.44 тэрбум ам.долларын орлого олсноор экспортын дүнгээр чулуун нүүрсийг давлаа.",
+        "Зэсийн хүдэр, баяжмалын экспортын өнгөрсөн оны мөн үеэс 40 хувиар нэмэгдсэн бол чулуун нүүрснийх 8 хувиар унаад байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1421,
+      "selected_sentence_indices": [
+        3,
+        9,
+        12
+      ],
+      "reference_summary": [
+        "Эрхэмсэг ноён Бандар Алхораеф“Ашигт малтмалын салбарын ирээдүйг хамтдаа тодорхойлох зорилготой энэхүү форумынхаа бий болгосон бодит үр дүнгийн талаар танилцуулахыг хүсэж байна.",
+        "Саудын Арабын Эрдэс баялгийн салбарт 2.5 их наяд ам.доллараар хэмжигдэхүйц боломжит нөөц бий.",
+        "Энэ жил 50,000 километр квадрат талбайд хайгуул хийх зөвшөөрөл олгоно."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 349,
+      "selected_sentence_indices": [
+        0,
+        2,
+        8
+      ],
+      "reference_summary": [
+        "Шадар сайд, ХҮН намын дарга Т.Доржханд цаг үеийн нөхцөл байдалтай холбогдуулан ХҮН нам Засгийн Газрыг тогтвортой ажиллуулах, унах биш үр дүн гаргах тал дээр нь ажиллахад зүйтэй гэх байр суурьт саналаа нэгтгэсэн гэв.",
+        "Учир нь энэ засгийн газарт орохдоо ХҮН нам тогтвортой засгийн газар бүрдүүлбэл орж ажиллана гэх амлалтыг авсан гэдгээ онцоллоо.",
+        "Үүнд ХҮН намын даргын хувьд байр сууриа илэрхийлж,үндэслэлгүйгээр засгийн газрыг тогтворгүй байдалд оруулбал бид хатуу хандана гэдгээ илэрхийлсэн."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 352,
+      "selected_sentence_indices": [
+        1,
+        9,
+        12
+      ],
+      "reference_summary": [
+        "Тус газрын дарга А.Намсаманд шүүхийн шийдвэр гүйцэтгэх байгууллага үйл ажиллагаагаа хэвийн явуулахад хүндрэл бэрхшээл учирч байгаа тул уг мэдээллийг хийж байна хэмээн тайлбарласан юм.",
+        "Нөгөөтэйгүүр ХЗДХ-ийн сайдаас хуулийн болон албан тушаалын тодорхойлолтод бүрэн нийцээгүй алба хаагчдыг дэвшүүлэн томил гэдэг шаардлагыг тавьдаг.",
+        "Тухайлбал, жолоочийнхоо эхнэрийг дарга болго гэсэн болгосон."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1997,
+      "selected_sentence_indices": [
+        0,
+        1,
+        2
+      ],
+      "reference_summary": [
+        "Монгол Улсын Ерөнхийлөгч У.Хүрэлсүх Бүгд Найрамдах Беларусь Улсын Ерөнхийлөгч Александр Григорьевич Лукашенкогийн урилгаар 2026 оны аравдугаар сарын 24-26-ны өдрүүдэд тус улсад төрийн айлчлал хийнэ.",
+        "Энэхүү айлчлал нь Монгол Улсын төрийн тэргүүний түвшинд Бүгд Найрамдах Беларусь Улсад хийж буй анхны айлчлал юм.",
+        "Айлчлалын хүрээнд хоёр улсын төрийн тэргүүн нар ганцаарчилсан уулзалт, албан ёсны хэлэлцээ хийж, хэвлэлд мэдээлэл хийнэ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2043,
+      "selected_sentence_indices": [
+        0,
+        12,
+        26
+      ],
+      "reference_summary": [
+        "Монгол түмний уламжлалт Үндэсний их баяр наадамд зориулан улс орнуудын төр засгийн тэргүүд, хаад мэндчилгээ дэвшүүлснийг Ерөнхийлөгчийн Тамгын Газрын цахим хуудсанд нийтлэгдсэн дарааллаар хүргэж байна.",
+        "Үндэсний их баяр наадмыг тохиолдуулан Монгол Улсын Ерөнхийлөгч Ухнаагийн Хүрэлсүхэд ОХУ-ын Ерөнхийлөгч В.В.Путин мэндчилгээ ирүүлжээ.",
+        "Монгол Улсын Ерөнхийлөгч Ухнаагийн Хүрэлсүхэд Япон Улсын Цог жавхлант Эзэн хаан Нарүхито Үндэсний их баяр наадмын мэндчилгээ ирүүллээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 575,
+      "selected_sentence_indices": [
+        0,
+        2,
+        5
+      ],
+      "reference_summary": [
+        "Бүгд Найрамдах Австри Улсын Холбооны Эмэгтэйчүүд, шинжлэх ухаан, судалгааны яам болон Австрийн Боловсрол, олон улсын хамтын ажиллагааны байгууллага хамтран зохион байгуулдаг Эрнст Махын тэтгэлэгт хөтөлбөр 2026 оны арванхоёрдугаар сарын 1-ний өдөр хүртэл сунгагдан өргөдөл хүлээн авч байна.",
+        "Дараах чиглэлээр өргөдөл гаргах боломжтой.",
+        "4. ТЭТГЭЛЭГТ БАГТАХ ЗАРДАЛ"
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 576,
+      "selected_sentence_indices": [
+        18,
+        21,
+        60
+      ],
+      "reference_summary": [
+        "Дуламсүрэнгийн Гүнболдын “Аарууру” тууж яг тэр шархны зовуурь дээрээс эхэлдэг.",
+        "Тэр аль хэдийн эцэг, нөхөр, хүүгээ дайны хар сүүдэрт алдаж, гээсэн эмэгтэй.",
+        "Хүн чанар ба хүнийг ангилан ялгадаг үзэл суртлын хоорондын зөрчил юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1025,
+      "selected_sentence_indices": [
+        1,
+        4,
+        6
+      ],
+      "reference_summary": [
+        "Ирэх есдүгээр сард Японд болох Азийн наадамд оролцох багийн бүрэлдэхүүнд одоогоор Хойд Америкийн Үндэсний Сагсан Бөмбөгийн Холбоо (NBA)-нд бүртгэлтэй цор ганц хятад тоглогч болох Ян Хансенийг оролцохгүй гэдгийг зарлалаа.",
+        "Тэгвэл Хятадын CBA холбооноос өнөөдөр 5х5 болон 3х3 сагсан бөмбөгийн төрөлд улсаа төлөөлөх багийн бүрэлдэхүүнээ зарлав.",
+        "Харин өнгөрсөн жилийн NBA-гийн драфтын №16-гаар \"Портлэнд\" багт очсон Ян Хансеныг ямар учраас тивийн тэмцээнийг өнжиж байгаа талаар дэлгэрэнгүй мэдээлэл өгөхөөс татгалзав."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1013,
+      "selected_sentence_indices": [
+        0,
+        2,
+        10
+      ],
+      "reference_summary": [
+        "Азийн хөлбөмбөгийн холбооны 20 хүртэлх насны Азийн аварга шалгаруулах тэмцээн 2027 онд БНХАУ-д болно.",
+        "Эндээс “I” хэсгийн тоглолтуудыг Монгол Улсын нийслэл Улаанбаатар хотноо зохион байгуулна.",
+        "Тоглолтууддаа хожиж дараагийн шатанд шалгарна гэсэн итгэлтэй байгаа болохоор үзэгчдийнхээ итгэлийг алдалгүй сайн тоглох болно."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 62,
+      "selected_sentence_indices": [
+        0,
+        9,
+        10
+      ],
+      "reference_summary": [
+        "Японы хэсэг эрдэмтэд далайн усанд хэдхэн цагийн дотор бүрэн уусдаг хуванцар материал бүтээснээ танилцуулжээ.",
+        "Түүний тайлбарласнаар шинэ материал нь нефтийн хуванцар шиг бат бөх боловч давсны нөлөөгөөр анхдагч бүрэлдэхүүн хэсэг болж задардаг гэнэ.",
+        "Тэдгээр бүрэлдэхүүн хэсгүүд дараа нь байгалийн гаралтай нянгаар боловсруулагдаж, ямар нэг бичил хэсэг үлдээдэггүй ажээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 214,
+      "selected_sentence_indices": [
+        0,
+        7,
+        17
+      ],
+      "reference_summary": [
+        "Харилцаа холбоо, мэдээлэл технологийн салбарын компаниуд өөрсдийн шинэ бүтээгдэхүүн, үйлчилгээ, технологийн дэвшлийг дөрвөн өдрийн турш таниулах боломжтой томоохон арга хэмжээ 6-р сарын 9-11-ний өдрүүдэд болж өнгөрлөө.",
+        "Хаанаас ч хамгийн хялбараар өөрийн хэрэгцээт зүйлсээ худалдаж авах боломжтой худалдагчгүй дэлгүүр бол Magic Store.",
+        "Харин аппликейшнээрээ захиалгаа өгөөд л гэртээ хүргүүлээд авах боломжтой үйлчилгээ бол “Zahii” юм."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 886,
+      "selected_sentence_indices": [
+        0,
+        1,
+        2
+      ],
+      "reference_summary": [
+        "Даваа гарагт Азийн наадамд оролцож буй Хятадын 13 настай тамирчин Юү Зиди усан сэлэлтийн бас нэг төрөлд алтан медаль зүүжээ.",
+        "Тэрбээр Ням гарагт 200 метрийн эрвээхэй сэлэлтийн төрөлд Азийн Наадмын дээд амжилтыг тогтоож, оролцсон анхны том тэмцээнээсээ алтан медаль зүүсэн юм.",
+        "Тэгвэл тэр өчигдөр 200 метрийн холимог сэлэлтийн төрөлд хоёр минут, 06.10 секунд хурдалсан үзүүлэлтээр түрүүлсэн нь Канадын тамирчин Саммер Макинтошийн тогтоосон дэлхийн дээд амжилтаас ердөө 0.40 секундээр удаан байжээ."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 898,
+      "selected_sentence_indices": [
+        0,
+        1,
+        8
+      ],
+      "reference_summary": [
+        "АНУ-ын эрх баригчид сансрын уудамд зэвсэг байрлуулснаа анх удаа албан ёсоор зарлажээ.",
+        "Энэ мэдэгдэл нь Орос, Хятад зэрэг улсуудтай дэлхийн тойрог замд зэвсэглэлээр өрсөлдөх уралдааныг эрчимжүүлж болзошгүйг шинжээчид анхааруулж байна.",
+        "АНУ-ын энэ мэдэгдлийн хариуд Хятадын гадаад хэргийн яам “сансарт дайн өдөөхөд бэлдэж”, “сансрын уудмыг зэвсэглэлээр хөөцөлдөх талбар болгож” буй Вашингтоны эрх баригчдыг шүүмжилсэн байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 803,
+      "selected_sentence_indices": [
+        1,
+        3,
+        18
+      ],
+      "reference_summary": [
+        "Тухайлбал Киев хотын гол гүүрнүүд сүүлийн дөрвөн өдөр дараалан Оросын нисгэгчгүй онгоцны цохилтод өртжээ.",
+        "Ням гарагт Германы канцлер Фридрих Мерц гэнэтийн айлчлалаар Киев хотод ирээд байх үед сүүлийн цохилт болсон байна.",
+        "Сүүлд Зеленский мэдэгдэлдээ 1.3 тэрбум еврогийн шинэ тусламжийн багцыг хүлээж авахаар Германы канцлертай тохиролцсоноо дурдсан байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 1620,
+      "selected_sentence_indices": [
+        0,
+        4,
+        15
+      ],
+      "reference_summary": [
+        "Foxt.app-ийн зорилго зөвхөн Монголын зах зээлд хэл сургалтын апп хөгжүүлэхэд бус, Монголд бүтээгдсэн технологийн бүтээгдэхүүнийг дэлхийн хэрэглэгчдэд хүргэхэд чиглэж байна.",
+        "Монголд бүтээгдсэн Foxt.app энэхүү хурдацтай өсөж буй зах зээлд өрсөлдөх зорилготой АНУ-д бүртгэлтэй стартап компани болсон байна.",
+        "Foxt.app-д одоогоор 3,700 гаруй багш бүртгэгдсэнээс 30 улсын 1,000 гаруй мэргэжлийн багш хичээл орох шалгуурыг биелүүлж онлайн хичээл орж эхлээд байна."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2626,
+      "selected_sentence_indices": [
+        5,
+        12,
+        33
+      ],
+      "reference_summary": [
+        "Монгол орны хувьд гадагш нь зарж мөнгө олдог орлогын маань 90 хувь илүүг Уул уурхайн бүтээгдэхүүн эзэлдэг юм.",
+        "Тэгэхээр дээр дурдсан гадаадаас орж ирдэг орлогын 90 хувийг үндсэндээ тѳмрийн хүдэр, зэс, нүүрс за тэгээд жаахан алт зэрэг бүрдүүлдэг билээ.",
+        "Гэхдээ энд нэг зүйлийг анхаарах ёстой нь зэс болон бусад металийн үнэ ойрын хэдхэн жилдээ өсөөд эргээд 2020 он орчим уналтад орно гэсэн таамаглал давамгайлж байгааг анхаарах хэрэгтэй байх."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    },
+    {
+      "article_id": 2694,
+      "selected_sentence_indices": [
+        0,
+        41,
+        85
+      ],
+      "reference_summary": [
+        "Олон улсад амжилттай яваа мэргэжлийн түвшний шилдэг багуудаас тоглох урилга авсан CSGO и-спортын тамирчин Б.Тэнгистэй ярилцлаа.",
+        "- Олон улсад амжилттай яваа хэд хэдэн багаас санал ирснээс шилж байгаад нэгийг нь сонгоно.",
+        "Нэг зүйлийг хэлэхэд оюуны спортын тамирчин гээд хөдөлгөөн хийхгүй байх нь буруу."
+      ],
+      "sentence_count": 3,
+      "status": "valid",
+      "is_valid": true,
+      "verification_warnings_or_errors": [],
+      "notes": ""
+    }
+  ]
+}

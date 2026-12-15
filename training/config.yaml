@@ -1,0 +1,51 @@
+# The ONLY configuration file. Every script reads it; each run copies it to runs/<run>/config_used.yaml.
+project:
+  title: "Монгол бичвэрийг хураангуйлах аргын судалгаа"
+  seed: 42            # dev/eval subset selection
+  source: "Ikon.mn"
+
+paths:
+  raw_dataset: "data/raw/ikon_dataset.json"                    # 2,750 articles
+  cleaned_dataset: "data/processed/ikon_dataset_cleaned.json"  # produced by prepare_data.py
+  pilot_subset: "data/processed/ikon_pilot_30.json"            # by-product of the cleaning script (not used in the study)
+  cleaning_report: "data/processed/cleaning_audit_summary.json"
+  dev_subset: "data/processed/dev_subset_30.json"
+  eval_subset: "data/processed/evaluation_articles.json"
+  references: "data/references/reference_summaries.json"       # GPT-6 silver references (used as-is, never regenerated)
+  expected_hashes: "data/expected_hashes.json"                 # SHA-256 of the two input files (raw corpus, references)
+  embedding_cache_dir: "cache/embeddings"                      # shared by tuned/fixed runs, provenance-checked
+
+data:
+  min_sentence_count: 3
+  dev_subset_size: 30
+  eval_subset_size: 45
+
+summarization:
+  k: 3
+  # Used only with --params fixed (optional). Default --params tuned selects them on dev-30
+  # (intrinsic-metric criteria, see results_summary.md).
+  fixed_params:
+    tfidf_idf_mode: "corpus_idf"
+    lexrank_threshold_tau: 0.10
+    position_alpha: 0.20
+    mmr_lambda: 0.70
+  # Fixed (not tuned):
+  textrank_damping: 0.85
+  lexrank_damping: 0.85
+  # Search grids used by --params tuned (documented here; defined in run_dev_hyperparameter_tuning):
+  grids:
+    lexrank_threshold_tau: [0.05, 0.10, 0.15, 0.20]
+    position_alpha: [0.10, 0.20, 0.35, 0.50]
+    mmr_lambda: [0.50, 0.70, 0.80]
+    tfidf_idf_mode: ["corpus_idf", "within_article_idf"]
+
+models:
+  device: "auto"        # auto = cuda > mps > cpu; an explicit device never falls back silently
+  mongolian_bert:
+    model_name: "tugstugi/bert-base-mongolian-cased"
+    use_fast_tokenizer: false   # SentencePiece (slow) tokenizer; failure is fatal, no fallback
+    max_length: 256
+    batch_size: 32
+  mongolian_sbert:
+    model_name: "gmunkhtur/paraphrase-mongolian-minilm-mn_v2"
+    batch_size: 64              # model's own max_seq_length is used and recorded

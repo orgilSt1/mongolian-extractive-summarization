@@ -1,0 +1,11 @@
+{
+  "run": "20261129_001203",
+  "pass": true,
+  "failures": [],
+  "notes": [
+    "accounting: {'raw_corpus_total_articles': 2750, 'excluded_during_cleaning': 350, 'total_articles_read': 2400, 'evaluated_articles': 2400, 'non_trivial_articles_n_ge_4': 2200, 'trivial_articles_n_eq_3': 200, 'skipped_articles_count': 0, 'skipped_articles': [], 'total_sentences_evaluated': 55434, 'summary_length_k': 3}",
+    "mongolian_bert: tokenizer=AlbertTokenizer fast=False device=cuda cached=True runtime=475.804s",
+    "mongolian_sbert: tokenizer=BertTokenizerFast fast=True device=cuda cached=True runtime=45.947s",
+    "applied hyperparameters (tuned): tau=0.1 alpha=0.2 lambda=0.7 idf=corpus_idf"
+  ]
+}
